@@ -291,7 +291,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 
 ## 🥔 Poteto
 
-Lauren Tan（poteto）是 [pstack](https://github.com/cursor/plugins/tree/main/pstack) 的作者，寫的都是怎麼讓 agent 值得信任到可以平行跑：先在 Cursor 做驗證迴圈，後來在 SpaceXSI 維護 Grok Bot。一個人就寫了這麼多，乾脆給她一格。
+Lauren Tan（poteto）是 [pstack](https://github.com/cursor/plugins/tree/main/pstack) 的作者。她的規矩是：agent 說「修好了」不算數，要自己打開 app 點過一遍、錄影交差才算；你糾正過它的事，就變成下次逃不掉的檢查。這套我們買單，所以她有自己一格。（演講的自動字幕把她的名字聽成 Potato，圖示就是這樣來的。）
 
 - **Cursor** — [可以信任的迴圈](https://x.com/poteto/status/2069824386283319343) · [前篇：我怎麼用 Cursor](https://x.com/poteto/status/2058975157503570132)
 - **SpaceXSI** — [pstack 完整指南（上）：讓 agent 自己驗證](https://x.com/poteto/status/2094457600259842065) · [下篇：用程式碼做規劃](https://x.com/poteto/status/2097732320606507506)

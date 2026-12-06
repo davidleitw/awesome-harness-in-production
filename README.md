@@ -291,7 +291,7 @@ Official product docs, open-source tools, and setup guides (living documents).
 
 ## 🥔 Poteto
 
-Lauren Tan (poteto), creator of [pstack](https://github.com/cursor/plugins/tree/main/pstack), on trusting agents enough to run them in parallel: verification loops at Cursor, then the Grok Bot codebase at SpaceXSI. One person, enough posts for her own shelf.
+Lauren Tan (poteto), creator of [pstack](https://github.com/cursor/plugins/tree/main/pstack). Her rule: an agent saying "fixed" doesn't count until it has clicked through the real app and brought back a video, and every correction you give it becomes a check it can't skip. We buy that, hence the shelf. (The talk's auto-captions call her "Potato", hence the icon.)
 
 - **Cursor** — [Loops You Can Trust](https://x.com/poteto/status/2069824386283319343) · [Prequel: How I Use Cursor](https://x.com/poteto/status/2058975157503570132)
 - **SpaceXSI** — [The Complete Guide to pstack, Part 1](https://x.com/poteto/status/2094457600259842065) · [Part 2](https://x.com/poteto/status/2097732320606507506)
