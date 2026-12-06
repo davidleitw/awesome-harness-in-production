@@ -291,7 +291,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 
 ## 🥔 Poteto
 
-Lauren Tan（poteto），[pstack](https://github.com/cursor/plugins/tree/main/pstack) 的作者。agent 說「修好了」她不信，要看錄影。
+Lauren Tan（poteto），[pstack](https://github.com/cursor/plugins/tree/main/pstack) 的作者，寫怎麼讓 agent 自己驗證成果：實際操作 app、留下影片和截圖當證據，糾正過的事寫成自動檢查。
 
 - **Cursor** — [可以信任的迴圈](https://x.com/poteto/status/2069824386283319343) · [前篇：我怎麼用 Cursor](https://x.com/poteto/status/2058975157503570132)
 - **SpaceXSI** — [pstack 完整指南（上）：讓 agent 自己驗證](https://x.com/poteto/status/2094457600259842065) · [下篇：用程式碼做規劃](https://x.com/poteto/status/2097732320606507506)

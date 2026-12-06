@@ -291,7 +291,7 @@ Official product docs, open-source tools, and setup guides (living documents).
 
 ## 🥔 Poteto
 
-Lauren Tan (poteto), creator of [pstack](https://github.com/cursor/plugins/tree/main/pstack). When an agent says "fixed", she asks for the video.
+Lauren Tan (poteto), creator of [pstack](https://github.com/cursor/plugins/tree/main/pstack), on getting agents to verify their own work: driving the real app, leaving videos and screenshots as evidence, and turning every correction into an automated check.
 
 - **Cursor** — [Loops You Can Trust](https://x.com/poteto/status/2069824386283319343) · [Prequel: How I Use Cursor](https://x.com/poteto/status/2058975157503570132)
 - **SpaceXSI** — [The Complete Guide to pstack, Part 1](https://x.com/poteto/status/2094457600259842065) · [Part 2](https://x.com/poteto/status/2097732320606507506)
