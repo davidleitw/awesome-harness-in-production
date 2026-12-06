@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**145 篇文章 · 54 家公司 · 已讀 1 篇**
+**148 篇文章 · 55 家公司 · 已讀 1 篇**
 
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
@@ -25,6 +25,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - [規模化營運與成本](#規模化營運與成本)
 - [組織導入與治理](#組織導入與治理)
 - [官方文件與工具](#官方文件與工具)
+- [🥔 Poteto](#-poteto)
 
 ## 從這裡開始
 
@@ -287,6 +288,14 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Anthropic** — [Claude Code 術語表](https://code.claude.com/docs/en/glossary)
 - **Anthropic** — [透過 Skills 擴充 Claude 的能力](https://code.claude.com/docs/en/skills)
 - **Anthropic** — [透過 MCP 將 Claude Code 連接到工具](https://code.claude.com/docs/en/mcp)
+
+## 🥔 Poteto
+
+Lauren Tan（poteto）是 [pstack](https://github.com/cursor/plugins/tree/main/pstack) 的作者，寫的都是怎麼讓 agent 值得信任到可以平行跑：先在 Cursor 做驗證迴圈，後來在 SpaceXSI 維護 Grok Bot。一個人就寫了這麼多，乾脆給她一格。
+
+- **Cursor** — [可以信任的迴圈](https://x.com/poteto/status/2069824386283319343) · [前篇：我怎麼用 Cursor](https://x.com/poteto/status/2058975157503570132)
+- **SpaceXSI** — [pstack 完整指南（上）：讓 agent 自己驗證](https://x.com/poteto/status/2094457600259842065) · [下篇：用程式碼做規劃](https://x.com/poteto/status/2097732320606507506)
+- **SpaceXSI** — [所有程式碼都是垃圾（除了我的）（演講）](https://www.youtube.com/watch?v=O_zcc6Xl12g)
 
 ## 授權
 

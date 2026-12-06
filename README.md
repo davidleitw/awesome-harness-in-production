@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**145 posts · 54 companies · 1 read**
+**148 posts · 55 companies · 1 read**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
@@ -25,6 +25,7 @@ A harness is everything around the model: the environment the agent runs in, the
 - [Scale, Operations & Cost](#scale-operations--cost)
 - [Organizational Adoption & Governance](#organizational-adoption--governance)
 - [Official Docs & Tools](#official-docs--tools)
+- [🥔 Poteto](#-poteto)
 
 ## Start here
 
@@ -287,6 +288,14 @@ Official product docs, open-source tools, and setup guides (living documents).
 - **Anthropic** — [Glossary](https://code.claude.com/docs/en/glossary)
 - **Anthropic** — [Extend Claude with skills](https://code.claude.com/docs/en/skills)
 - **Anthropic** — [Connect Claude Code to tools via MCP](https://code.claude.com/docs/en/mcp)
+
+## 🥔 Poteto
+
+Lauren Tan (poteto), creator of [pstack](https://github.com/cursor/plugins/tree/main/pstack), on trusting agents enough to run them in parallel: verification loops at Cursor, then the Grok Bot codebase at SpaceXSI. One person, enough posts for her own shelf.
+
+- **Cursor** — [Loops You Can Trust](https://x.com/poteto/status/2069824386283319343) · [Prequel: How I Use Cursor](https://x.com/poteto/status/2058975157503570132)
+- **SpaceXSI** — [The Complete Guide to pstack, Part 1](https://x.com/poteto/status/2094457600259842065) · [Part 2](https://x.com/poteto/status/2097732320606507506)
+- **SpaceXSI** — [All Code Is Slop (Except Mine) (talk)](https://www.youtube.com/watch?v=O_zcc6Xl12g)
 
 ## License
 
