@@ -4,7 +4,7 @@
 
 How companies build AI coding agent harnesses in production: first-hand engineering posts on verification, sandboxes, and code review, with a short summary for each.
 
-**110 posts · 39 companies · 0 summarized**
+**145 posts · 54 companies · 0 summarized**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
@@ -51,6 +51,15 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **Sanity** — [“Hi @s”: How we built our company agent harness](https://www.sanity.io/engineering/how-we-built-our-company-agent-harness)
 - **Airwallex** — [AirDev: How We Taught AI Agents to Ship Production Code](https://careers.airwallex.com/blog/airdev-ai-agents/)
 - **LinkedIn** — [Where Agents Meet the Browser: Building a Browser-Native Agent](https://www.linkedin.com/blog/engineering/ai/where-agents-meet-the-browser-building-a-browser-native-agent)
+- **CyberAgent** — [Product development with two engineers x AI: a setup where AI leads more than half the dev process (Japanese)](https://developers.cyberagent.co.jp/blog/archives/62110/)
+- **ZOZO** — [Making AI-driven development an org standard with two commands: Claude Code x Codex from design to test (Japanese)](https://techblog.zozo.com/entry/ai-development-two-commands)
+
+### Inside product harnesses
+
+- **OpenAI** — [Unrolling the Codex agent loop](https://openai.com/index/unrolling-the-codex-agent-loop/)
+- **OpenAI** — [Unlocking the Codex harness: how we built the App Server](https://openai.com/index/unlocking-the-codex-harness/)
+- **Microsoft** — [The Coding Harness Behind GitHub Copilot in VS Code](https://code.visualstudio.com/blogs/2026/05/15/agent-harnesses-github-copilot-vscode)
+- **ByteDance** — [From completion to agentic edit: how Trae's code editing evolved in production (Chinese)](https://www.infoq.cn/article/ep5bs0fmyalbanwhohoe)
 
 ### Evolving the harness
 
@@ -64,6 +73,7 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **Anthropic** — [Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
 - **Anthropic** — [Harness design for long-running application development](https://www.anthropic.com/research/harness-design-long-running-apps)
 - **Anthropic** — [Scaling Managed Agents: Decoupling the brain from the hands](https://www.anthropic.com/research/managed-agents)
+- **Xiaohongshu** — [AI writes code fast, so why isn't delivery faster? Xiaohongshu Muse's agentic architecture (Chinese)](https://www.infoq.cn/article/l88X1azz8wfwphDyECoP)
 
 ### Multi-agent orchestration
 
@@ -80,18 +90,32 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 
 Getting company knowledge, playbooks, and skills (AGENTS.md and the like) into the repo so agents can find and use them.
 
+### Rules files, skills and tools
+
 - **LinkedIn** — [Contextual agent playbooks and tools: How LinkedIn gave AI coding agents organizational context](https://www.linkedin.com/blog/engineering/ai/contextual-agent-playbooks-and-tools-how-linkedin-gave-ai-coding-agents-organizational-context)
-- **Spotify** — [Background Coding Agents: Context Engineering (Honk, Part 2)](https://engineering.atspotify.com/2025/11/context-engineering-background-coding-agents-part-2)
 - **LINE Yahoo** — [Turning personal AI agent setups into team assets: distributing skills, instructions, and MCP with APM across editors (Japanese)](https://techblog.lycorp.co.jp/ja/20260930a)
-- **Asana** — [Spec-driven development: The Good Parts - and what we learned after three months](https://asana.com/inside-asana/spec-driven-development)
-- **Notion** — [Building Shared Memory for AI Agents in Notion](https://www.notion.com/blog/building-shared-memory-for-ai-agents-in-notion)
-- **Shopify** — [Introducing Roast: Structured AI workflows made easy](https://shopify.engineering/introducing-roast)
-- **Meta** — [How Meta Used AI to Map Tribal Knowledge in Large-Scale Data Pipelines](https://engineering.fb.com/2026/04/06/developer-tools/how-meta-used-ai-to-map-tribal-knowledge-in-large-scale-data-pipelines/)
 - **Pinterest** — [An Engineer’s Guide to Better AI Skills: Implementing a Testing Process to Optimize Agent Performance in Any Repository or Skill](https://medium.com/pinterest-engineering/an-engineers-guide-to-better-ai-skills-implementing-a-testing-process-to-optimize-agent-a000c9c9abcd)
 - **Datadog** — [How Datadog built a “universal machine tool” for Claude Code](https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code)
 - **LinkedIn** — [500 Skills, Zero Fine-Tuning: LinkedIn’s Playbook for AI Agents](https://ai.engineer/talks/9wZpvF3QleU-500-skills-zero-fine-tuning-linkedins-playbook)
 - **Salesforce** — [Supercharging AI Agents: Build a Git-Based Engineering Knowledge Framework in 20 Minutes](https://engineering.salesforce.com/supercharging-ai-agents-build-a-git-based-engineering-knowledge-framework-in-20-minutes/)
+- **Stripe** — [You can't whisper at an AI agent](https://stripe.dev/blog/ai-steering-experiments)
+- **Mercari** — [Taming Agents in the Mercari Web Monorepo](https://engineering.mercari.com/en/blog/entry/20251030-taming-agents-in-the-mercari-web-monorepo/)
+
+### Memory and knowledge retrieval
+
+- **Notion** — [Building Shared Memory for AI Agents in Notion](https://www.notion.com/blog/building-shared-memory-for-ai-agents-in-notion)
+- **Meta** — [How Meta Used AI to Map Tribal Knowledge in Large-Scale Data Pipelines](https://engineering.fb.com/2026/04/06/developer-tools/how-meta-used-ai-to-map-tribal-knowledge-in-large-scale-data-pipelines/)
+- **GitHub** — [Building an agentic memory system for GitHub Copilot](https://github.blog/ai-and-ml/github-copilot/building-an-agentic-memory-system-for-github-copilot/)
+- **LINE Yahoo** — [Making team memory searchable let us hand whole tasks to AI (Japanese)](https://techblog.lycorp.co.jp/ja/20260929a)
+
+### Context engineering and workflows
+
+- **Spotify** — [Background Coding Agents: Context Engineering (Honk, Part 2)](https://engineering.atspotify.com/2025/11/context-engineering-background-coding-agents-part-2)
+- **Asana** — [Spec-driven development: The Good Parts - and what we learned after three months](https://asana.com/inside-asana/spec-driven-development)
+- **Shopify** — [Introducing Roast: Structured AI workflows made easy](https://shopify.engineering/introducing-roast)
 - **Microsoft** — [Tuning AI agents for complex HR work at Microsoft](https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/)
+- **Manus** — [Context Engineering for AI Agents: Lessons from Building Manus](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus)
+- **HumanLayer** — [Advanced Context Engineering for Coding Agents](https://www.humanlayer.dev/blog/advanced-context-engineering)
 
 ## Execution Environments & Sandboxes
 
@@ -107,6 +131,14 @@ Remote dev environments, sandboxes, MCP gateways, identity and isolation: the la
 - **Coinbase** — [Coding Had a Concurrency Problem: How Mux Helped Solve It](https://www.coinbase.com/blog/coding-had-a-concurrency-problem-how-mux-helped-solve-it)
 - **Netflix / JetBrains** — [How Netflix Made AI Coding Agents More Efficient with JetBrains IDE Intelligence](https://blog.jetbrains.com/ai/2026/10/how-netflix-made-ai-coding-agents-more-efficient/)
 
+### Sandboxes and permission control
+
+- **Anthropic** — [Beyond permission prompts: making Claude Code more secure and autonomous](https://www.anthropic.com/engineering/claude-code-sandboxing)
+- **Anthropic** — [How we built Claude Code auto mode](https://www.anthropic.com/engineering/claude-code-auto-mode)
+- **GitHub** — [Under the hood: Security architecture of GitHub Agentic Workflows](https://github.blog/ai-and-ml/generative-ai/under-the-hood-security-architecture-of-github-agentic-workflows/)
+- **Anthropic** — [How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude)
+- **Cursor** — [Implementing a secure sandbox for local agents](https://cursor.com/blog/agent-sandboxing)
+
 ### MCP gateways and tool access
 
 - **Uber** — [Designing MCP Gateway Uber’s MCP Management Platform](https://www.uber.com/us/en/blog/designing-mcp-gateway/)
@@ -114,12 +146,14 @@ Remote dev environments, sandboxes, MCP gateways, identity and isolation: the la
 - **Pinterest** — [Building an MCP Ecosystem at Pinterest](https://medium.com/pinterest-engineering/building-an-mcp-ecosystem-at-pinterest-d881eb4c16f1)
 - **DoorDash** — [How DoorDash Built a Centralized Gateway for AI Agent-Tool Access](https://careersatdoordash.com/blog/how-doordash-built-a-centralized-gateway-for-ai-agent-tool-access/)
 - **LINE Yahoo** — [The story of Flava MCP Hub: laying the plumbing for the AI era (Japanese)](https://techblog.lycorp.co.jp/ja/20261203a)
+- **freee** — [Toward AI-driven development: how freee is evolving its dev environment (part 1) (Japanese)](https://developers.freee.co.jp/entry/ai-driven-development-01)
 
 ### Security, identity and isolation
 
 - **Grab** — [Palana (Part 1): Why Grab built a secure platform for autonomous AI Agents](https://engineering.grab.com/palana-part-1-secure-platform-for-ai-agents) · [Part 2](https://engineering.grab.com/part-2-palana-architecture)
 - **Uber** — [Solving the Identity Crisis for AI Agents](https://www.uber.com/us/en/blog/solving-the-agent-identity-crisis/)
 - **Figma** — [How we secure Figma’s multiplayer agent platform](https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/)
+- **Mercari** — [Enabling AI usage at Mercari with Secure Devin Management](https://engineering.mercari.com/en/blog/entry/20260403-secure-devin-management/)
 
 ## Verification, Evals & CI
 
@@ -132,6 +166,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Uber** — [uReview: Scalable, Trustworthy GenAI for Code Review at Uber](https://www.uber.com/us/en/blog/ureview/)
 - **DoorDash** — [How DoorDash built an AI code reviewer engineers actually listen to](https://careersatdoordash.com/blog/doordash-built-an-ai-code-reviewer-engineers-actually-listen-to/) · [Follow-up](https://careersatdoordash.com/blog/how-we-learned-to-trust-our-ai-code-reviewer-at-doordash/)
 - **GitHub** — [More agents, fewer blind spots: Inside GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
+- **Recruit** — [AI drafts the review, humans choose (Japanese)](https://blog.recruit.co.jp/data/articles/ai-review-skills/)
 
 ### Testing and feedback loops
 
@@ -141,6 +176,11 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Slack** — [Agentic Testing: Where Agents Fit in the E2E Testing Stack](https://slack.engineering/agentic-testing-where-agents-fit-in-the-e2e-testing-stack/)
 - **Spotify** — [AI Changed How Spotify Builds. What We Learned (and Fixed) About Quality at Higher Velocity](https://engineering.atspotify.com/2026/9/ai-changed-how-spotify-builds-what-we-learned-and-fixed-about-quality-at-higher-velocity)
 - **Anthropic** — [How the Claude Code team thinks about verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+- **Money Forward** — [Making Verification Repeatable with AI: A Small Team, Three Products](https://global.moneyforward-dev.jp/2026/11/18/making-verification-repeatable-with-ai/)
+- **Ant Group** — [The next step for AI coding is acceptance, not speed: Ant Digital's harness engineering (Chinese)](https://www.infoq.cn/article/A2IFuW8yiYhRqXizT5Uu)
+- **Meituan** — [Managing AI coding with agent-evaluation thinking: AI refactoring of 310k lines (Chinese)](https://tech.meituan.com/2026/05/07/Agent-AI-Coding.html)
+- **Meituan** — [Using AI coding in a system that cannot fail: distributed storage practice and limits (Chinese)](https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html)
+- **Meituan** — [AI coding and unit tests co-evolving: from verification to driving (Chinese)](https://tech.meituan.com/2025/12/05/AI-Coding-Unit-Testing.html)
 
 ### Evals and benchmarks
 
@@ -149,6 +189,8 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Elastic** — [Trust, but benchmark: How we let an AI agent optimize Elasticsearch](https://www.elastic.co/search-labs/blog/ai-code-optimization-elasticsearch-agent-harness)
 - **Grab** — [Grab Bench: Evaluating AI on Grab-shaped production work](https://engineering.grab.com/grab-bench-evaluating-ai)
 - **Airbnb** — [How Airbnb evaluates coding models](https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/)
+- **Anthropic** — [An update on recent Claude Code quality reports](https://www.anthropic.com/engineering/april-23-postmortem)
+- **Anthropic** — [Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/engineering/infrastructure-noise)
 
 ### Security and failure diagnosis
 
@@ -166,6 +208,9 @@ Coding agents that leave the laptop, run in the background for a long time, and 
 - **DoorDash** — [Delegating Engineering Work To Cloud-Based Agents](https://careersatdoordash.com/blog/delegating-engineering-work-to-cloud-based-agents/)
 - **DoorDash** — [Inside One Engineer’s Journey to Master Long-Running Agents](https://careersatdoordash.com/blog/engineers-journey-long-running-ai-agents/)
 - **OpenAI** — [How iFood scales coding agents across 15,000 repositories](https://openai.com/business/customer-stories/ifood)
+- **OpenAI** — [Run long horizon tasks with Codex](https://developers.openai.com/blog/run-long-horizon-tasks-with-codex/)
+- **Anthropic** — [Building a C compiler with a team of parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler)
+- **SmartHR** — [AI-driven development: velocity 2x in a year, then 5x in a month (Japanese)](https://tech.smarthr.jp/entry/2026/12/02/170145)
 
 ## Scale, Operations & Cost
 
@@ -187,6 +232,7 @@ What happens once usage grows: cost, migrations, tech-debt cleanup, platform ope
 - **Google** — [Pioneering AI-assisted code migration: How Google achieved 6x faster migration from TensorFlow to JAX](https://cloud.google.com/blog/topics/developers-practitioners/6x-faster-migration-from-tensorflow-to-jax)
 - **Slack** — [Balancing Old Tricks with New Feats: AI-Powered Conversion From Enzyme to React Testing Library at Slack](https://slack.engineering/balancing-old-tricks-with-new-feats-ai-powered-conversion-from-enzyme-to-react-testing-library-at-slack/)
 - **Anthropic** — [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)
+- **DeNA** — [Migrating a legacy API with Devin as the AI engineer [DeNA Infra SRE] (Japanese)](https://engineering.dena.com/blog/2025/12/legacy-code-migration-using-devin/)
 
 ### Cost and performance
 
@@ -194,23 +240,31 @@ What happens once usage grows: cost, migrations, tech-debt cleanup, platform ope
 - **Datadog** — [From hand-tuned Go to self-optimizing code: Building BitsEvolve](https://www.datadoghq.com/blog/engineering/self-optimizing-system/)
 - **LINE Yahoo** — [How to compare the cost and results of AI agents: log aggregation units and model choice (Japanese)](https://techblog.lycorp.co.jp/ja/20261111b)
 - **Pinterest** — [Shared Pools, Individual Limits: How Pinterest Budgets AI Tools](https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae)
+- **freee** — [freee's AI-driven development in numbers (part 2) (Japanese)](https://developers.freee.co.jp/entry/ai-driven-development-2025-report)
 
 ## Organizational Adoption & Governance
 
 How teams roll agents out, govern them, and run an AI-native engineering org.
 
+### Company-wide rollouts
+
 - **Block** — [AI-Assisted Development at Block](https://engineering.block.xyz/blog/ai-assisted-development-at-block)
 - **Grab** — [Cursor at Grab: Adoption and impact](https://engineering.grab.com/cursor-at-grab-adoption-and-impact)
 - **Microsoft** — [Engineering the Frontier Firm: Sharing our AI-native approach to software development](https://www.microsoft.com/insidetrack/blog/engineering-the-frontier-firm-sharing-our-ai-native-approach-to-software-development/)
+- **Coinbase** — [Coinbase’s bet on agent-first development](https://linear.app/customers/coinbase)
+- **Anthropic** — [How Anthropic teams use Claude Code](https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf)
+- **Salesforce** — [Embracing AI: How Writing Less Code Accelerated Engineering by 10x](https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/)
+- **LINE Yahoo** — [From legacy project to AI-driven project: an AX roadmap (Japanese)](https://techblog.lycorp.co.jp/ja/20260706b)
+- **Kuaishou** — [3 years, 10,000 engineers: Kuaishou's tech team on its AI R&D paradigm shift (Chinese)](https://www.infoq.cn/article/9rX1Ov951gKtaTmQb8Jq)
+
+### Developer tools and experience
+
 - **Meta** — [How Meta Built Forum With AI-Native Engineering](https://engineering.fb.com/2026/10/15/ml-applications/how-meta-built-forum-ai-native-engineering/)
 - **Datadog** — [Three internal tools Datadog built with AI that improved developer experience and system performance](https://www.datadoghq.com/blog/how-datadog-uses-ai-to-build-internal-software-delivery-tools-and-improve-system/)
 - **Coinbase** — [Tools for Developer Productivity at Coinbase](https://www.coinbase.com/blog/Tools-for-Developer-Productivity-at-Coinbase)
-- **Coinbase** — [Coinbase’s bet on agent-first development](https://linear.app/customers/coinbase)
 - **Coinbase** — [Automating Figma-to-Code at Coinbase](https://www.coinbase.com/blog/automating-figma-to-code-at-coinbase)
 - **Spotify** — [Coding Is No Longer the Constraint: Scaling Developer Experience to Teams and Agents at Spotify](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 - **Cloudflare** — [How we’re rethinking work at Cloudflare with Cloudflare OS](https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/)
-- **Anthropic** — [How Anthropic teams use Claude Code](https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf)
-- **Salesforce** — [Embracing AI: How Writing Less Code Accelerated Engineering by 10x](https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/)
 
 ## Official Docs & Tools
 
