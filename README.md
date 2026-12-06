@@ -2,13 +2,14 @@
 
 [繁體中文](README.zh-TW.md)
 
-How companies build AI agent harnesses in production.
+How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
 **145 posts · 54 companies · 1 read**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
 - **Included:** posts written by the company itself, with concrete mechanisms or numbers.
+- **Suggest a post:** found a good one that fits? [Open an issue](https://github.com/davidleitw/awesome-harness-in-production/issues/new) with the link.
 - **Summaries and notes:** entries with a summary and notes have been read and discussed. The summary covers what the post says; the notes are our take after reading, including what's still unclear. The rest are links for now and will be filled in over time.
 
 ## Contents
@@ -283,6 +284,7 @@ Official product docs, open-source tools, and setup guides (living documents).
 - **Anthropic** — [Glossary](https://code.claude.com/docs/en/glossary)
 - **Anthropic** — [Extend Claude with skills](https://code.claude.com/docs/en/skills)
 - **Anthropic** — [Connect Claude Code to tools via MCP](https://code.claude.com/docs/en/mcp)
+
 ## License
 
 The summaries and curation in this repository are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

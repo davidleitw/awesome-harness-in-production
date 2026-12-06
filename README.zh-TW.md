@@ -2,13 +2,14 @@
 
 [English](README.md)
 
-整理各家公司在正式環境怎麼打造 AI agent 的 harness。
+整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
 **145 篇文章 · 54 家公司 · 已讀 1 篇**
 
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
 - **收錄標準：** 公司自己發表、有具體做法或數字的文章。
+- **推薦文章：** 讀到寫得好、符合標準的文章，歡迎[開 issue](https://github.com/davidleitw/awesome-harness-in-production/issues/new) 附上連結。
 - **摘要與心得：** 附摘要和心得的條目都已讀完並討論過。摘要寫文章講了什麼；心得是讀完後的判斷，也會寫還沒想通的地方。其他條目暫時只有連結，會慢慢補上。
 
 ## 目錄
@@ -283,6 +284,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Anthropic** — [Claude Code 術語表](https://code.claude.com/docs/en/glossary)
 - **Anthropic** — [透過 Skills 擴充 Claude 的能力](https://code.claude.com/docs/en/skills)
 - **Anthropic** — [透過 MCP 將 Claude Code 連接到工具](https://code.claude.com/docs/en/mcp)
+
 ## 授權
 
 本專案的摘要與整理內容採用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權。
