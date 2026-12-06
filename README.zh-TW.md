@@ -4,6 +4,8 @@
 
 整理各家公司如何在正式環境打造 AI coding agent 的 harness：只收公司自己寫的一手文章，每篇附上問題、做法、代價的簡短摘要。
 
+**110 篇文章 · 39 家公司 · 已摘要 0 篇**
+
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
 - **收錄標準：** 公司自己發表、有具體做法或數字的文章。
@@ -11,6 +13,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 
 ## 目錄
 
+- [從這裡開始](#從這裡開始)
 - [Harness 架構與設計](#harness-架構與設計)
 - [Context 與知識](#context-與知識)
 - [執行環境與沙箱](#執行環境與沙箱)
@@ -20,32 +23,58 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - [組織導入與治理](#組織導入與治理)
 - [官方文件與工具](#官方文件與工具)
 
-## Harness 架構與設計
+## 從這裡開始
 
-怎麼設計 agent 的執行框架、任務拆解、多 agent 協作，以及讓 harness 比模型更長壽。
+最能看出正式環境的 harness 長什麼樣子的 8 篇。
 
 - **OpenAI** — [Harness engineering：在 agent-first 世界中運用 Codex](https://openai.com/index/harness-engineering/)
 - **Cloudflare** — [我們建在自家平台上的內部 AI 工程技術堆疊](https://blog.cloudflare.com/internal-ai-engineering-stack/)
 - **Cursor** — [持續改進我們的 agent harness](https://cursor.com/blog/continually-improving-agent-harness)
 - **Shopify** — [打造比模型更長壽的 agentic harness](https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model)
+- **Shopify** — [深入 River 底層](https://shopify.engineering/under-the-river)
 - **Dropbox** — [Dropbox Nova：把 agent 修補接上固定的驗證與交付流程](https://dropbox.tech/machine-learning/introducing-nova-our-internal-platform-for-coding-agents)
 - **Stripe** — [Minions：Stripe 一次交付、端到端的 Coding Agents](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)
-- **LINE Yahoo** — [LINE：從個人 Agent 到可重用的團隊工作](https://techblog.lycorp.co.jp/ja/20261116b)
+- **Spotify** — [超過 1,500 個 PR 之後：Spotify 的背景 Coding Agent 之旅（Honk 第一篇）](https://engineering.atspotify.com/2025/11/spotifys-background-coding-agent-part-1)
+
+## Harness 架構與設計
+
+怎麼設計 agent 的執行框架、任務拆解、多 agent 協作，以及讓 harness 比模型更長壽。
+
+### 公司內部 agent 平台
+
+- **OpenAI** — [Harness engineering：在 agent-first 世界中運用 Codex](https://openai.com/index/harness-engineering/)
+- **Cloudflare** — [我們建在自家平台上的內部 AI 工程技術堆疊](https://blog.cloudflare.com/internal-ai-engineering-stack/)
+- **Shopify** — [打造比模型更長壽的 agentic harness](https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model)
+- **Dropbox** — [Dropbox Nova：把 agent 修補接上固定的驗證與交付流程](https://dropbox.tech/machine-learning/introducing-nova-our-internal-platform-for-coding-agents)
+- **Stripe** — [Minions：Stripe 一次交付、端到端的 Coding Agents](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents) · [第二篇](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2)
+- **LINE Yahoo** — [LINE：從個人 Agent 到可重用的團隊工作（日文）](https://techblog.lycorp.co.jp/ja/20261116b)
 - **Sanity** — [「Hi @s」：我們如何打造公司的 Agent Harness](https://www.sanity.io/engineering/how-we-built-our-company-agent-harness)
-- **Stripe** — [Minions：Stripe 一次交付、端到端的 Coding Agents——第二篇](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2)
-- **Anthropic** — [為長時間執行的 Agents 設計有效的 Harness](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
-- **Anthropic** — [長時間應用程式開發的 Harness 設計](https://www.anthropic.com/research/harness-design-long-running-apps)
-- **Stripe** — [Stripe 的付款方式工廠：協調 Agents，完成重複但各有差異的整合](https://stripe.dev/blog/stripes-payment-method-factory-orchestrating-agents-for-repeated-custom-integrations)
 - **Airwallex** — [AirDev：我們如何教 AI agents 交付正式環境程式碼](https://careers.airwallex.com/blog/airdev-ai-agents/)
-- **Anthropic** — [擴充 Managed Agents：將推理核心與執行工具分離](https://www.anthropic.com/research/managed-agents)
+- **LinkedIn** — [當 Agent 遇上瀏覽器：打造瀏覽器原生 Agent](https://www.linkedin.com/blog/engineering/ai/where-agents-meet-the-browser-building-a-browser-native-agent)
+
+### 持續改進 harness
+
+- **Cursor** — [持續改進我們的 agent harness](https://cursor.com/blog/continually-improving-agent-harness)
 - **Replit** — [讓模型決定委派、成本級別與思考強度](https://frontier.replit.com/free-the-models/)
-- **Cognition** — [哪些多 Agent 模式在實務中有效](https://cognition.com/blog/multi-agents-working)
-- **Vercel** — [介紹 eve](https://vercel.com/blog/introducing-eve)
-- **LangChain** — [用於公司內部 Coding Agents 的開源框架](https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents)
 - **LangChain** — [固定模型，以 Trace 分析改進 Harness](https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering)
 - **Google** — [以 Behavioral Evals 保護 Harness 的重要行為](https://developers.googleblog.com/en/the-anatomy-of-harness-engineering-how-to-evaluate-iterate-and-guard-ai-coding-agents/)
+
+### 長時間執行與執行架構
+
+- **Anthropic** — [為長時間執行的 Agents 設計有效的 Harness](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+- **Anthropic** — [長時間應用程式開發的 Harness 設計](https://www.anthropic.com/research/harness-design-long-running-apps)
+- **Anthropic** — [擴充 Managed Agents：將推理核心與執行工具分離](https://www.anthropic.com/research/managed-agents)
+
+### 多 agent 與編排
+
+- **Stripe** — [Stripe 的付款方式工廠：協調 Agents，完成重複但各有差異的整合](https://stripe.dev/blog/stripes-payment-method-factory-orchestrating-agents-for-repeated-custom-integrations)
+- **Cognition** — [哪些多 Agent 模式在實務中有效](https://cognition.com/blog/multi-agents-working)
 - **Cognition** — [歷史對照：多 Agent 的上下文與決策一致性](https://cognition.com/blog/dont-build-multi-agents)
-- **LinkedIn** — [當 Agent 遇上瀏覽器：打造瀏覽器原生 Agent](https://www.linkedin.com/blog/engineering/ai/where-agents-meet-the-browser-building-a-browser-native-agent)
+
+### 開源框架
+
+- **Vercel** — [介紹 eve](https://vercel.com/blog/introducing-eve)
+- **LangChain** — [用於公司內部 Coding Agents 的開源框架](https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents)
 
 ## Context 與知識
 
@@ -53,7 +82,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 
 - **LinkedIn** — [具備情境的 Agent 工作手冊與工具：LinkedIn 如何讓 AI Coding Agents 理解組織知識](https://www.linkedin.com/blog/engineering/ai/contextual-agent-playbooks-and-tools-how-linkedin-gave-ai-coding-agents-organizational-context)
 - **Spotify** — [背景 Coding Agents：上下文工程（Honk 第二篇）](https://engineering.atspotify.com/2025/11/context-engineering-background-coding-agents-part-2)
-- **LINE Yahoo** — [以 APM 把 Skills、指示與 MCP 設定分發到團隊](https://techblog.lycorp.co.jp/ja/20260930a)
+- **LINE Yahoo** — [以 APM 把 Skills、指示與 MCP 設定分發到團隊（日文）](https://techblog.lycorp.co.jp/ja/20260930a)
 - **Asana** — [Asana：規格驅動開發，三個月後學到什麼](https://asana.com/inside-asana/spec-driven-development)
 - **Notion** — [Notion Lore：共享記憶如何保持有用](https://www.notion.com/blog/building-shared-memory-for-ai-agents-in-notion)
 - **Shopify** — [介紹 Roast：輕鬆建立結構化 AI 工作流](https://shopify.engineering/introducing-roast)
@@ -68,47 +97,64 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 
 遠端開發環境、sandbox、MCP gateway、身分與隔離，以及 agent 實際跑起來的那一層。
 
+### 開發環境與 agent 執行平台
+
 - **Shopify** — [深入 River 底層](https://shopify.engineering/under-the-river)
 - **Shopify** — [我們為 AI Agents 打造了行動開發環境](https://shopify.engineering/remote-dev)
 - **Temporal** — [Temporal Pi：中斷之後，先釐清哪些動作已經發生](https://temporal.io/blog/the-immortal-life-of-pi-running-the-pi-coding-agent-on-temporal)
-- **Grab** — [Palana 第一篇：Grab 為何替自主 AI agents 建立安全平台](https://engineering.grab.com/palana-part-1-secure-platform-for-ai-agents)
-- **Grab** — [Palana 第二篇：為 AI agents 設計隔離、身分與可稽核性](https://engineering.grab.com/part-2-palana-architecture)
-- **Uber** — [設計 MCP Gateway：Uber 的 MCP 管理平台](https://www.uber.com/us/en/blog/designing-mcp-gateway/)
-- **Uber** — [解決 AI agents 的身分危機](https://www.uber.com/us/en/blog/solving-the-agent-identity-crisis/)
-- **Cloudflare** — [WriteGuard：為 MCP servers 提供細粒度控制](https://blog.cloudflare.com/mcp-portal-writeguard-private-beta/)
 - **Anthropic** — [重新設計 Anthropic 的原始碼版本控制](https://www.anthropic.com/research/redesigning-source-control)
 - **Shopify** — [River 如何將安全修復工作推進到合併](https://shopify.engineering/river-vulnerability-remediation)
-- **Pinterest** — [在 Pinterest 建立 MCP 生態系](https://medium.com/pinterest-engineering/building-an-mcp-ecosystem-at-pinterest-d881eb4c16f1)
 - **Coinbase** — [Coding Had a Concurrency Problem: How Mux Helped Solve It](https://www.coinbase.com/blog/coding-had-a-concurrency-problem-how-mux-helped-solve-it)
-- **DoorDash** — [How DoorDash Built a Centralized Gateway for AI Agent-Tool Access](https://careersatdoordash.com/blog/how-doordash-built-a-centralized-gateway-for-ai-agent-tool-access/)
 - **Netflix / JetBrains** — [Netflix 如何運用 JetBrains IDE 程式理解能力，提升 AI coding agents 的效率](https://blog.jetbrains.com/ai/2026/10/how-netflix-made-ai-coding-agents-more-efficient/)
+
+### MCP 入口與工具存取
+
+- **Uber** — [設計 MCP Gateway：Uber 的 MCP 管理平台](https://www.uber.com/us/en/blog/designing-mcp-gateway/)
+- **Cloudflare** — [WriteGuard：為 MCP servers 提供細粒度控制](https://blog.cloudflare.com/mcp-portal-writeguard-private-beta/)
+- **Pinterest** — [在 Pinterest 建立 MCP 生態系](https://medium.com/pinterest-engineering/building-an-mcp-ecosystem-at-pinterest-d881eb4c16f1)
+- **DoorDash** — [How DoorDash Built a Centralized Gateway for AI Agent-Tool Access](https://careersatdoordash.com/blog/how-doordash-built-a-centralized-gateway-for-ai-agent-tool-access/)
+- **LINE Yahoo** — [Flava MCP Hub 的歷程：為 AI 時代鋪設管線（日文）](https://techblog.lycorp.co.jp/ja/20261203a)
+
+### 安全、身分與隔離
+
+- **Grab** — [Palana 第一篇：Grab 為何替自主 AI agents 建立安全平台](https://engineering.grab.com/palana-part-1-secure-platform-for-ai-agents) · [第二篇](https://engineering.grab.com/part-2-palana-architecture)
+- **Uber** — [解決 AI agents 的身分危機](https://www.uber.com/us/en/blog/solving-the-agent-identity-crisis/)
 - **Figma** — [我們如何保護 Figma 的多人協作 agent 平台](https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/)
-- **LINE Yahoo** — [Flava MCP Hub 的歷程：為 AI 時代鋪設管線](https://techblog.lycorp.co.jp/ja/20261203a)
 
 ## 驗證、評測與 CI
 
 eval、測試、AI code review、回饋迴路，以及用機制把品質變成可重跑的標準。
 
-- **Uber** — [Uber：把 Skill 當成持續維護的團隊能力](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/)
-- **Datadog** — [Datadog：讓事故評測保留真實雜訊](https://www.datadoghq.com/blog/engineering/bits-ai-eval-platform/)
-- **Spotify** — [背景 Coding Agents：透過強健的回饋迴圈取得可預期結果（Honk 第三篇）](https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3)
-- **Replit** — [Replit：把實際操作接回代理的自我測試](https://frontier.replit.com/automated-self-testing/)
-- **Elastic** — [Elastic：用可重複量測驗收代理的效能修改](https://www.elastic.co/search-labs/blog/ai-code-optimization-elasticsearch-agent-harness)
+### AI code review
+
 - **Cloudflare** — [大規模編排 AI 程式碼審查](https://blog.cloudflare.com/ai-code-review/)
 - **Cloudflare** — [Cloudflare 如何使用 AI 落實工程規範](https://blog.cloudflare.com/engineering-standards-enforcement/)
 - **Uber** — [uReview：Uber 可擴展且值得信賴的生成式 AI 程式碼審查](https://www.uber.com/us/en/blog/ureview/)
-- **DoorDash** — [DoorDash 如何打造工程師願意採納的 AI Code Reviewer](https://careersatdoordash.com/blog/doordash-built-an-ai-code-reviewer-engineers-actually-listen-to/)
-- **DoorDash** — [我們如何逐步信任 DoorDash 的 AI Code Reviewer](https://careersatdoordash.com/blog/how-we-learned-to-trust-our-ai-code-reviewer-at-doordash/)
+- **DoorDash** — [DoorDash 如何打造工程師願意採納的 AI Code Reviewer](https://careersatdoordash.com/blog/doordash-built-an-ai-code-reviewer-engineers-actually-listen-to/) · [續篇](https://careersatdoordash.com/blog/how-we-learned-to-trust-our-ai-code-reviewer-at-doordash/)
+- **GitHub** — [更多 agents、更少盲點：深入 GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
+
+### 測試與回饋迴圈
+
+- **Spotify** — [背景 Coding Agents：透過強健的回饋迴圈取得可預期結果（Honk 第三篇）](https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3)
+- **Replit** — [Replit：把實際操作接回代理的自我測試](https://frontier.replit.com/automated-self-testing/)
 - **Airbnb** — [使用 LLM 加速大規模測試遷移](https://airbnb.tech/infrastructure/accelerating-large-scale-test-migration-with-llms/)
-- **Grab** — [Grab Bench：以符合 Grab 真實情境的正式環境工作評估 AI](https://engineering.grab.com/grab-bench-evaluating-ai)
 - **Slack** — [Agent 測試：Agents 在端到端測試架構中適合扮演什麼角色](https://slack.engineering/agentic-testing-where-agents-fit-in-the-e2e-testing-stack/)
-- **Figma** — [Figma 如何運用 Agents 提早找出安全弱點](https://www.figma.com/blog/how-figma-stays-ahead-of-vulnerabilities-with-agents/)
-- **Figma** — [我們如何運用 Agents 保護 Figma 的內部系統](https://www.figma.com/blog/how-we-secure-figmas-internal-systems-with-agents/)
 - **Spotify** — [AI 改變了 Spotify 的開發方式：加速交付後，我們學到並修正了哪些品質問題](https://engineering.atspotify.com/2026/9/ai-changed-how-spotify-builds-what-we-learned-and-fixed-about-quality-at-higher-velocity)
 - **Anthropic** — [Claude Code 團隊如何思考驗證](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
-- **Netflix** — [以 Pensive AI 提升故障診斷的可靠性](https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015)
-- **GitHub** — [更多 agents、更少盲點：深入 GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
+
+### 評測與 benchmark
+
+- **Uber** — [Uber：把 Skill 當成持續維護的團隊能力](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/)
+- **Datadog** — [Datadog：讓事故評測保留真實雜訊](https://www.datadoghq.com/blog/engineering/bits-ai-eval-platform/)
+- **Elastic** — [Elastic：用可重複量測驗收代理的效能修改](https://www.elastic.co/search-labs/blog/ai-code-optimization-elasticsearch-agent-harness)
+- **Grab** — [Grab Bench：以符合 Grab 真實情境的正式環境工作評估 AI](https://engineering.grab.com/grab-bench-evaluating-ai)
 - **Airbnb** — [Airbnb 如何評測 coding 模型](https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/)
+
+### 資安與故障診斷
+
+- **Figma** — [Figma 如何運用 Agents 提早找出安全弱點](https://www.figma.com/blog/how-figma-stays-ahead-of-vulnerabilities-with-agents/)
+- **Figma** — [我們如何運用 Agents 保護 Figma 的內部系統](https://www.figma.com/blog/how-we-secure-figmas-internal-systems-with-agents/)
+- **Netflix** — [以 Pensive AI 提升故障診斷的可靠性](https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015)
 
 ## 背景／非同步 coding agent
 
@@ -125,21 +171,29 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 
 用量上來之後的成本、遷移、技術債清理、平台營運與 CI/SCM 擴展。
 
+### 平台營運
+
 - **Uber** — [以 Uber 規模高效運作軟體工廠](https://www.uber.com/us/en/blog/efficient-software-factory/)
-- **Cloudflare** — [持續細查與優化，讓我們的推論帳單減少 68%](https://blog.cloudflare.com/obsessive-inference-optimization/)
-- **Uber** — [用 AI 刪除程式碼：Uber 的 agent 技術債清理實務](https://www.uber.com/us/en/blog/ai-code-cleanup/)
 - **Grab** — [Agent 平台第一篇：我們如何協助 Grab 大規模建置與執行 AI Agents](https://engineering.grab.com/how-grab-builds-and-runs-ai-agents-at-scale)
+- **Salesforce** — [Salesforce 如何將大規模 AI 生產力導入日常運作](https://engineering.salesforce.com/how-salesforce-engineering-operationalized-ai-productivity-at-scale/)
+- **Harness** — [當寫程式不再是瓶頸：為 AI Agents 擴充原始碼版本控制與 CI](https://www.harness.io/blog/when-code-stops-being-the-bottleneck)
+- **Salesforce** — [以 AI 落實 SLO：5 分鐘內偵測服務效能衰退](https://engineering.salesforce.com/operationalizing-slos-with-ai-service-degradation-detection-in-under-5-minutes/)
+
+### 程式遷移與技術債
+
+- **Uber** — [用 AI 刪除程式碼：Uber 的 agent 技術債清理實務](https://www.uber.com/us/en/blog/ai-code-cleanup/)
 - **Grab** — [用 AI 擴大 Distroless 的採用範圍](https://engineering.grab.com/scaling-out-distroless-adoption-with-ai)
 - **Google** — [使用 AI 加速程式碼遷移](https://research.google/blog/accelerating-code-migrations-with-ai/)
 - **Google** — [開創 AI 輔助程式碼遷移：Google 如何讓 TensorFlow 到 JAX 的遷移加快六倍](https://cloud.google.com/blog/topics/developers-practitioners/6x-faster-migration-from-tensorflow-to-jax)
-- **Datadog** — [從手動調校 Go 到自動優化程式碼：打造 BitsEvolve](https://www.datadoghq.com/blog/engineering/self-optimizing-system/)
 - **Slack** — [結合傳統技巧與新能力：Slack 如何以 AI 將 Enzyme 測試轉換為 React Testing Library](https://slack.engineering/balancing-old-tricks-with-new-feats-ai-powered-conversion-from-enzyme-to-react-testing-library-at-slack/)
-- **Salesforce** — [Salesforce 如何將大規模 AI 生產力導入日常運作](https://engineering.salesforce.com/how-salesforce-engineering-operationalized-ai-productivity-at-scale/)
-- **LINE Yahoo** — [如何比較 Agent 的成本與成果](https://techblog.lycorp.co.jp/ja/20261111b)
-- **Harness** — [當寫程式不再是瓶頸：為 AI Agents 擴充原始碼版本控制與 CI](https://www.harness.io/blog/when-code-stops-being-the-bottleneck)
 - **Anthropic** — [遷移我們的 Messages API 到 Rust](https://www.anthropic.com/research/migrating-api-to-rust)
+
+### 成本與效能
+
+- **Cloudflare** — [持續細查與優化，讓我們的推論帳單減少 68%](https://blog.cloudflare.com/obsessive-inference-optimization/)
+- **Datadog** — [從手動調校 Go 到自動優化程式碼：打造 BitsEvolve](https://www.datadoghq.com/blog/engineering/self-optimizing-system/)
+- **LINE Yahoo** — [如何比較 Agent 的成本與成果（日文）](https://techblog.lycorp.co.jp/ja/20261111b)
 - **Pinterest** — [共享資金池、個人上限：Pinterest 如何為 AI 工具編列預算](https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae)
-- **Salesforce** — [以 AI 落實 SLO：5 分鐘內偵測服務效能衰退](https://engineering.salesforce.com/operationalizing-slos-with-ai-service-degradation-detection-in-under-5-minutes/)
 
 ## 組織導入與治理
 
@@ -162,14 +216,11 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 
 產品官方文件、開源工具與安裝指南（持續更新的活文件）。
 
-- **Shopify** — [Shopify Roast v1.0.0 版本發布](https://github.com/Shopify/roast/releases/tag/v1.0.0)
-- **Shopify** — [Shopify Roast：結構化 AI 工作流專案](https://github.com/Shopify/roast)
-- **LangChain** — [LangChain Open SWE 開源專案](https://github.com/langchain-ai/open-swe)
-- **LangChain** — [Open SWE 安裝指南](https://github.com/langchain-ai/open-swe/blob/main/docs/INSTALLATION.md)
+- **Shopify** — [Shopify Roast：結構化 AI 工作流專案](https://github.com/Shopify/roast) · [v1.0.0 發布](https://github.com/Shopify/roast/releases/tag/v1.0.0)
+- **LangChain** — [LangChain Open SWE 開源專案](https://github.com/langchain-ai/open-swe) · [安裝指南](https://github.com/langchain-ai/open-swe/blob/main/docs/INSTALLATION.md)
 - **Anthropic** — [Claude Code 術語表](https://code.claude.com/docs/en/glossary)
 - **Anthropic** — [透過 Skills 擴充 Claude 的能力](https://code.claude.com/docs/en/skills)
 - **Anthropic** — [透過 MCP 將 Claude Code 連接到工具](https://code.claude.com/docs/en/mcp)
-
 ## 授權
 
 本專案的摘要與整理內容採用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權。
