@@ -10,7 +10,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 
 - **收錄標準：** 公司自己發表、有具體做法或數字的文章。
 - **推薦文章：** 讀到寫得好、符合標準的文章，歡迎[開 issue](https://github.com/davidleitw/awesome-harness-in-production/issues/new) 附上連結。
-- **摘要與心得：** 附摘要和心得的條目都已讀完並討論過。摘要寫文章講了什麼；心得是讀完後的判斷，也會寫還沒想通的地方。其他條目暫時只有連結，會慢慢補上。
+- **摘要與心得：** 附摘要和心得的條目都已讀完並討論過。摘要寫文章講了什麼；心得是讀完後的判斷，有時會附一個值得思考的問題。其他條目暫時只有連結，會慢慢補上。
 
 ## 目錄
 
@@ -51,7 +51,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
     - 合併：agent 互相 review，擋住合併的關卡很少；產量夠高時，事後修正比等待便宜。
 
     代價是 agent 會照抄 repo 裡既有的爛寫法。團隊曾經每週五整天人工清理，後來改成把 golden principles 寫進 repo，由背景 agent 定期掃描、開小的重構 PR。原文也說這套高度依賴這個 repo 的投入，不能假設舊 codebase 直接套用。
-  - 心得：agent 能不靠人長時間運作，要靠三樣東西：context 讓它知道該做什麼，lint 和 test 檢查它寫得合不合規，可觀測性給它跑起來的證據。這三樣還要定期清理，不然 agent 會把走樣的部分當範例複製下去。還沒想通的：agent 互相 review 到全部滿意為止，這個循環會不會停；舊 codebase 要怎麼遷移，原文沒講。
+  - 心得：agent 能不靠人長時間運作，要靠三樣東西：context 讓它知道該做什麼，lint 和 test 檢查它寫得合不合規，可觀測性給它跑起來的證據。這三樣還要定期清理，不然 agent 會把走樣的部分當範例複製下去。值得思考：已經累積大量舊程式碼的專案，要怎麼一步步搭起這套 harness？
 - **Cloudflare** — [我們建在自家平台上的內部 AI 工程技術堆疊](https://blog.cloudflare.com/internal-ai-engineering-stack/)
 - **Shopify** — [打造比模型更長壽的 agentic harness](https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model)
 - **Dropbox** — [Dropbox Nova：把 agent 修補接上固定的驗證與交付流程](https://dropbox.tech/machine-learning/introducing-nova-our-internal-platform-for-coding-agents)

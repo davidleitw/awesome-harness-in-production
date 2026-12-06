@@ -10,7 +10,7 @@ A harness is everything around the model: the environment the agent runs in, the
 
 - **Included:** posts written by the company itself, with concrete mechanisms or numbers.
 - **Suggest a post:** found a good one that fits? [Open an issue](https://github.com/davidleitw/awesome-harness-in-production/issues/new) with the link.
-- **Summaries and notes:** entries with a summary and notes have been read and discussed. The summary covers what the post says; the notes are our take after reading, including what's still unclear. The rest are links for now and will be filled in over time.
+- **Summaries and notes:** entries with a summary and notes have been read and discussed. The summary covers what the post says; the notes are our take after reading, sometimes with an open question worth thinking about. The rest are links for now and will be filled in over time.
 
 ## Contents
 
@@ -51,7 +51,7 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
     - Merging: agents review each other's PRs and few gates block a merge; at this volume, fixing later costs less than waiting.
 
     Trade-off: the agent copies whatever bad patterns already exist. The team once spent every Friday cleaning up by hand, then wrote "golden principles" into the repo and had background agents scan for drift and open small refactoring PRs. The post says this depends on heavy investment in this one repo and shouldn't be assumed to carry over to an existing codebase.
-  - Notes: An agent can run for long stretches without a human only if it has three things: context so it knows what to do, lints and tests that check its code follows the rules, and observability that shows what happens when the code runs. All three need regular cleanup, or the agent copies the drift as if it were the pattern to follow. Still open: whether the agent-to-agent review loop ever settles, and how to migrate an existing codebase; the post doesn't say.
+  - Notes: An agent can run for long stretches without a human only if it has three things: context so it knows what to do, lints and tests that check its code follows the rules, and observability that shows what happens when the code runs. All three need regular cleanup, or the agent copies the drift as if it were the pattern to follow. Worth thinking about: how would you build this kind of harness, step by step, into a project that already has years of code?
 - **Cloudflare** — [The AI engineering stack we built internally — on the platform we ship](https://blog.cloudflare.com/internal-ai-engineering-stack/)
 - **Shopify** — [Building an agentic harness that outlasts the model](https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model)
 - **Dropbox** — [Introducing Nova, our internal platform for coding agents](https://dropbox.tech/machine-learning/introducing-nova-our-internal-platform-for-coding-agents)
