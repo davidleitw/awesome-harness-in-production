@@ -1,3 +1,5 @@
+![Awesome Harness in Production](assets/banner.png)
+
 # Awesome Harness in Production
 
 [English](README.md)

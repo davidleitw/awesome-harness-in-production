@@ -1,3 +1,5 @@
+![Awesome Harness in Production](assets/banner.png)
+
 # Awesome Harness in Production
 
 [繁體中文](README.zh-TW.md)
