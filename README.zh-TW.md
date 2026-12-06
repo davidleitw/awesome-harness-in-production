@@ -2,14 +2,14 @@
 
 [English](README.md)
 
-整理各家公司如何在正式環境打造 AI coding agent 的 harness：只收公司自己寫的一手文章，每篇附上問題、做法、代價的簡短摘要。
+整理各家公司在正式環境怎麼打造 AI agent 的 harness。
 
-**145 篇文章 · 54 家公司 · 已摘要 0 篇**
+**145 篇文章 · 54 家公司 · 已讀 1 篇**
 
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
 - **收錄標準：** 公司自己發表、有具體做法或數字的文章。
-- **摘要：** 有摘要（問題、做法、代價）的是已經讀過並討論過的；其他暫時只有連結，讀完會陸續補上。
+- **摘要與心得：** 附摘要和心得的條目都已讀完並討論過。摘要寫文章講了什麼；心得是讀完後的判斷，也會寫還沒想通的地方。其他條目暫時只有連結，會慢慢補上。
 
 ## 目錄
 
@@ -43,6 +43,14 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 ### 公司內部 agent 平台
 
 - **OpenAI** — [Harness engineering：在 agent-first 世界中運用 Codex](https://openai.com/index/harness-engineering/)
+  - 摘要：OpenAI 一個團隊從空 repo 開始，規定人不手寫任何程式碼，5 個月由 Codex 寫出約 100 萬行、合併約 1,500 個 PR（3 位工程師，後來 7 位，平均每人每天 3.5 個 PR）。人的工作變成：agent 卡住時找出缺了什麼能力，再讓 Codex 自己補進 repo。做法分四塊：
+    - context：AGENTS.md 只寫約 100 行當目錄，細節放在 docs/，agent 需要時再去找；Slack 上的討論、沒寫下來的共識都要寫進 repo，不然 agent 看不到。
+    - 規範：每個業務領域固定分層、只能單向依賴，用自訂 lint 和結構測試檢查；lint 錯誤訊息直接寫怎麼修。
+    - 驗證：每個 worktree 各開一份 app 和一整套 log、metrics、traces 工具，agent 用 Chrome DevTools 操作 UI，查「啟動有沒有少於 800ms」這類指標，任務結束一起拆掉。
+    - 合併：agent 互相 review，擋住合併的關卡很少；產量夠高時，事後修正比等待便宜。
+
+    代價是 agent 會照抄 repo 裡既有的爛寫法。團隊曾經每週五整天人工清理，後來改成把 golden principles 寫進 repo，由背景 agent 定期掃描、開小的重構 PR。原文也說這套高度依賴這個 repo 的投入，不能假設舊 codebase 直接套用。
+  - 心得：agent 能不靠人長時間運作，要靠三樣東西：context 讓它知道該做什麼，lint 和 test 檢查它寫得合不合規，可觀測性給它跑起來的證據。這三樣還要定期清理，不然 agent 會把走樣的部分當範例複製下去。還沒想通的：agent 互相 review 到全部滿意為止，這個循環會不會停；舊 codebase 要怎麼遷移，原文沒講。
 - **Cloudflare** — [我們建在自家平台上的內部 AI 工程技術堆疊](https://blog.cloudflare.com/internal-ai-engineering-stack/)
 - **Shopify** — [打造比模型更長壽的 agentic harness](https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model)
 - **Dropbox** — [Dropbox Nova：把 agent 修補接上固定的驗證與交付流程](https://dropbox.tech/machine-learning/introducing-nova-our-internal-platform-for-coding-agents)

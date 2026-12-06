@@ -2,14 +2,14 @@
 
 [繁體中文](README.zh-TW.md)
 
-How companies build AI coding agent harnesses in production: first-hand engineering posts on verification, sandboxes, and code review, with a short summary for each.
+How companies build AI agent harnesses in production.
 
-**145 posts · 54 companies · 0 summarized**
+**145 posts · 54 companies · 1 read**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
 - **Included:** posts written by the company itself, with concrete mechanisms or numbers.
-- **Summaries:** entries with a summary (problem, approach, trade-off) have been read and discussed. The rest are links for now; summaries are added as we read.
+- **Summaries and notes:** entries with a summary and notes have been read and discussed. The summary covers what the post says; the notes are our take after reading, including what's still unclear. The rest are links for now and will be filled in over time.
 
 ## Contents
 
@@ -43,6 +43,14 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 ### Internal agent platforms
 
 - **OpenAI** — [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)
+  - Summary: An OpenAI team started from an empty repo with one rule: humans write no code by hand. In five months Codex wrote about 1M lines and merged about 1,500 PRs (3 engineers, later 7; about 3.5 PRs per engineer per day). The humans' job became finding what capability the agent lacked whenever it got stuck, then having Codex add it to the repo. Four pieces:
+    - Context: AGENTS.md is a ~100-line table of contents; details live in docs/ and the agent looks them up when needed. Slack discussions and unwritten agreements have to go into the repo, or the agent can't see them.
+    - Rules: each business domain has fixed layers with one-way dependencies, checked by custom lints and structural tests; lint error messages say how to fix the violation.
+    - Verification: each worktree gets its own app instance and its own logs, metrics, and traces stack. The agent drives the UI through Chrome DevTools and checks targets like "startup under 800ms"; everything is torn down when the task ends.
+    - Merging: agents review each other's PRs and few gates block a merge; at this volume, fixing later costs less than waiting.
+
+    Trade-off: the agent copies whatever bad patterns already exist. The team once spent every Friday cleaning up by hand, then wrote "golden principles" into the repo and had background agents scan for drift and open small refactoring PRs. The post says this depends on heavy investment in this one repo and shouldn't be assumed to carry over to an existing codebase.
+  - Notes: An agent can run for long stretches without a human only if it has three things: context so it knows what to do, lints and tests that check its code follows the rules, and observability that shows what happens when the code runs. All three need regular cleanup, or the agent copies the drift as if it were the pattern to follow. Still open: whether the agent-to-agent review loop ever settles, and how to migrate an existing codebase; the post doesn't say.
 - **Cloudflare** — [The AI engineering stack we built internally — on the platform we ship](https://blog.cloudflare.com/internal-ai-engineering-stack/)
 - **Shopify** — [Building an agentic harness that outlasts the model](https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model)
 - **Dropbox** — [Introducing Nova, our internal platform for coding agents](https://dropbox.tech/machine-learning/introducing-nova-our-internal-platform-for-coding-agents)
