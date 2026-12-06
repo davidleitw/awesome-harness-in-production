@@ -53,6 +53,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **LinkedIn** — [當 Agent 遇上瀏覽器：打造瀏覽器原生 Agent](https://www.linkedin.com/blog/engineering/ai/where-agents-meet-the-browser-building-a-browser-native-agent)
 - **CyberAgent** — [兩名工程師 × AI 撐起的產品開發：「開發流程有一半以上由 AI 主導」體制的實踐（日文）](https://developers.cyberagent.co.jp/blog/archives/62110/)
 - **ZOZO** — [用兩個指令把 AI 驅動開發變成組織標準：Claude Code × Codex 從設計做到測試（日文）](https://techblog.zozo.com/entry/ai-development-two-commands)
+- **Xiaohongshu** — [AI 寫程式碼飛快，為何交付沒有變快？小紅書 Muse 的 Agentic 架構實踐（簡體中文）](https://www.infoq.cn/article/l88X1azz8wfwphDyECoP)
 
 ### 產品 harness 的內部設計
 
@@ -73,7 +74,6 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Anthropic** — [為長時間執行的 Agents 設計有效的 Harness](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
 - **Anthropic** — [長時間應用程式開發的 Harness 設計](https://www.anthropic.com/research/harness-design-long-running-apps)
 - **Anthropic** — [擴充 Managed Agents：將推理核心與執行工具分離](https://www.anthropic.com/research/managed-agents)
-- **Xiaohongshu** — [AI 寫程式碼飛快，為何交付沒有變快？小紅書 Muse 的 Agentic 架構實踐（簡體中文）](https://www.infoq.cn/article/l88X1azz8wfwphDyECoP)
 
 ### 多 agent 與編排
 
@@ -246,11 +246,12 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 
 團隊怎麼推廣、怎麼治理、AI-native 工程組織怎麼運作。
 
-### 全公司導入
+### 導入與工作方式
 
 - **Block** — [Block 如何推動 AI 輔助開發](https://engineering.block.xyz/blog/ai-assisted-development-at-block)
 - **Grab** — [Grab 使用 Cursor 的採用情況與影響](https://engineering.grab.com/cursor-at-grab-adoption-and-impact)
 - **Microsoft** — [打造前沿企業：分享我們的 AI 原生軟體開發方式](https://www.microsoft.com/insidetrack/blog/engineering-the-frontier-firm-sharing-our-ai-native-approach-to-software-development/)
+- **Meta** — [Meta 如何以 AI 原生工程方式打造 Forum](https://engineering.fb.com/2026/10/15/ml-applications/how-meta-built-forum-ai-native-engineering/)
 - **Coinbase** — [Coinbase 押注以 agent 為先的開發方式](https://linear.app/customers/coinbase)
 - **Anthropic** — [Anthropic 各團隊如何使用 Claude Code](https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf)
 - **Salesforce** — [擁抱 AI：少寫程式碼如何讓工程速度提升 10 倍](https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/)
@@ -259,7 +260,6 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 
 ### 開發工具與體驗
 
-- **Meta** — [Meta 如何以 AI 原生工程方式打造 Forum](https://engineering.fb.com/2026/10/15/ml-applications/how-meta-built-forum-ai-native-engineering/)
 - **Datadog** — [Datadog 用 AI 打造的三項內部工具：改善開發者體驗與系統效能](https://www.datadoghq.com/blog/how-datadog-uses-ai-to-build-internal-software-delivery-tools-and-improve-system/)
 - **Coinbase** — [Tools for Developer Productivity at Coinbase](https://www.coinbase.com/blog/Tools-for-Developer-Productivity-at-Coinbase)
 - **Coinbase** — [Automating Figma-to-Code at Coinbase](https://www.coinbase.com/blog/automating-figma-to-code-at-coinbase)

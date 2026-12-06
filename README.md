@@ -53,6 +53,7 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **LinkedIn** — [Where Agents Meet the Browser: Building a Browser-Native Agent](https://www.linkedin.com/blog/engineering/ai/where-agents-meet-the-browser-building-a-browser-native-agent)
 - **CyberAgent** — [Product development with two engineers x AI: a setup where AI leads more than half the dev process (Japanese)](https://developers.cyberagent.co.jp/blog/archives/62110/)
 - **ZOZO** — [Making AI-driven development an org standard with two commands: Claude Code x Codex from design to test (Japanese)](https://techblog.zozo.com/entry/ai-development-two-commands)
+- **Xiaohongshu** — [AI writes code fast, so why isn't delivery faster? Xiaohongshu Muse's agentic architecture (Chinese)](https://www.infoq.cn/article/l88X1azz8wfwphDyECoP)
 
 ### Inside product harnesses
 
@@ -73,7 +74,6 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **Anthropic** — [Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
 - **Anthropic** — [Harness design for long-running application development](https://www.anthropic.com/research/harness-design-long-running-apps)
 - **Anthropic** — [Scaling Managed Agents: Decoupling the brain from the hands](https://www.anthropic.com/research/managed-agents)
-- **Xiaohongshu** — [AI writes code fast, so why isn't delivery faster? Xiaohongshu Muse's agentic architecture (Chinese)](https://www.infoq.cn/article/l88X1azz8wfwphDyECoP)
 
 ### Multi-agent orchestration
 
@@ -246,11 +246,12 @@ What happens once usage grows: cost, migrations, tech-debt cleanup, platform ope
 
 How teams roll agents out, govern them, and run an AI-native engineering org.
 
-### Company-wide rollouts
+### Rollouts and ways of working
 
 - **Block** — [AI-Assisted Development at Block](https://engineering.block.xyz/blog/ai-assisted-development-at-block)
 - **Grab** — [Cursor at Grab: Adoption and impact](https://engineering.grab.com/cursor-at-grab-adoption-and-impact)
 - **Microsoft** — [Engineering the Frontier Firm: Sharing our AI-native approach to software development](https://www.microsoft.com/insidetrack/blog/engineering-the-frontier-firm-sharing-our-ai-native-approach-to-software-development/)
+- **Meta** — [How Meta Built Forum With AI-Native Engineering](https://engineering.fb.com/2026/10/15/ml-applications/how-meta-built-forum-ai-native-engineering/)
 - **Coinbase** — [Coinbase’s bet on agent-first development](https://linear.app/customers/coinbase)
 - **Anthropic** — [How Anthropic teams use Claude Code](https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf)
 - **Salesforce** — [Embracing AI: How Writing Less Code Accelerated Engineering by 10x](https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/)
@@ -259,7 +260,6 @@ How teams roll agents out, govern them, and run an AI-native engineering org.
 
 ### Developer tools and experience
 
-- **Meta** — [How Meta Built Forum With AI-Native Engineering](https://engineering.fb.com/2026/10/15/ml-applications/how-meta-built-forum-ai-native-engineering/)
 - **Datadog** — [Three internal tools Datadog built with AI that improved developer experience and system performance](https://www.datadoghq.com/blog/how-datadog-uses-ai-to-build-internal-software-delivery-tools-and-improve-system/)
 - **Coinbase** — [Tools for Developer Productivity at Coinbase](https://www.coinbase.com/blog/Tools-for-Developer-Productivity-at-Coinbase)
 - **Coinbase** — [Automating Figma-to-Code at Coinbase](https://www.coinbase.com/blog/automating-figma-to-code-at-coinbase)
