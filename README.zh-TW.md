@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**148 篇文章 · 55 家公司 · 已讀 1 篇**
+**150 篇文章 · 55 家公司 · 已讀 1 篇**
 
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
@@ -204,6 +204,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Airbnb** — [Airbnb 如何評測 coding 模型](https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/)
 - **Anthropic** — [關於近期 Claude Code 品質回報的說明](https://www.anthropic.com/engineering/april-23-postmortem)
 - **Anthropic** — [量化 agentic coding eval 中的基礎設施雜訊](https://www.anthropic.com/engineering/infrastructure-noise)
+- **Ramp** — [把瀏覽器自動化當成程式碼最佳化問題](https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem)
 
 ### 資安與故障診斷
 
@@ -221,6 +222,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **DoorDash** — [Delegating Engineering Work To Cloud-Based Agents](https://careersatdoordash.com/blog/delegating-engineering-work-to-cloud-based-agents/)
 - **DoorDash** — [一位工程師掌握長時間執行 Agents 的歷程](https://careersatdoordash.com/blog/engineers-journey-long-running-ai-agents/)
 - **OpenAI** — [iFood 如何將 coding agents 擴展到 15,000 個 repository](https://openai.com/business/customer-stories/ifood)
+- **OpenAI** — [Sierra 用 Codex 在 2 天內完成 3 個月的工作](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
 - **OpenAI** — [用 Codex 執行長時間任務](https://developers.openai.com/blog/run-long-horizon-tasks-with-codex/)
 - **Anthropic** — [用一組平行運作的 Claude 打造 C 編譯器](https://www.anthropic.com/engineering/building-c-compiler)
 - **SmartHR** — [靠 AI 驅動開發，velocity 花一年翻倍、接著一個月變成五倍：開發流程自動化，以及跨入需求定義階段（日文）](https://tech.smarthr.jp/entry/2026/12/02/170145)
