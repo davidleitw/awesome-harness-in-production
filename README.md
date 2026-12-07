@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**148 posts · 55 companies · 1 read**
+**150 posts · 55 companies · 1 read**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
@@ -204,6 +204,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Airbnb** — [How Airbnb evaluates coding models](https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/)
 - **Anthropic** — [An update on recent Claude Code quality reports](https://www.anthropic.com/engineering/april-23-postmortem)
 - **Anthropic** — [Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/engineering/infrastructure-noise)
+- **Ramp** — [Browser Automation as a Code Optimization Problem](https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem)
 
 ### Security and failure diagnosis
 
@@ -221,6 +222,7 @@ Coding agents that leave the laptop, run in the background for a long time, and 
 - **DoorDash** — [Delegating Engineering Work To Cloud-Based Agents](https://careersatdoordash.com/blog/delegating-engineering-work-to-cloud-based-agents/)
 - **DoorDash** — [Inside One Engineer’s Journey to Master Long-Running Agents](https://careersatdoordash.com/blog/engineers-journey-long-running-ai-agents/)
 - **OpenAI** — [How iFood scales coding agents across 15,000 repositories](https://openai.com/business/customer-stories/ifood)
+- **OpenAI** — [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
 - **OpenAI** — [Run long horizon tasks with Codex](https://developers.openai.com/blog/run-long-horizon-tasks-with-codex/)
 - **Anthropic** — [Building a C compiler with a team of parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler)
 - **SmartHR** — [AI-driven development: velocity 2x in a year, then 5x in a month (Japanese)](https://tech.smarthr.jp/entry/2026/12/02/170145)
