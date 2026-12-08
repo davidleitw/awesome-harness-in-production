@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**150 posts · 55 companies · 1 read**
+**153 posts · 55 companies · 1 read**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
@@ -98,6 +98,7 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 
 - **Vercel** — [Introducing eve](https://vercel.com/blog/introducing-eve)
 - **LangChain** — [Open SWE: An Open-Source Framework for Internal Coding Agents](https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents)
+- **GitHub** — [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 
 ## Context & Knowledge
 
@@ -256,6 +257,7 @@ What happens once usage grows: cost, migrations, tech-debt cleanup, platform ope
 - **LINE Yahoo** — [How to compare the cost and results of AI agents: log aggregation units and model choice (Japanese)](https://techblog.lycorp.co.jp/ja/20261111b)
 - **Pinterest** — [Shared Pools, Individual Limits: How Pinterest Budgets AI Tools](https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae)
 - **freee** — [freee's AI-driven development in numbers (part 2) (Japanese)](https://developers.freee.co.jp/entry/ai-driven-development-2025-report)
+- **Meta** — [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/)
 
 ## Organizational Adoption & Governance
 
@@ -280,6 +282,7 @@ How teams roll agents out, govern them, and run an AI-native engineering org.
 - **Coinbase** — [Automating Figma-to-Code at Coinbase](https://www.coinbase.com/blog/automating-figma-to-code-at-coinbase)
 - **Spotify** — [Coding Is No Longer the Constraint: Scaling Developer Experience to Teams and Agents at Spotify](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 - **Cloudflare** — [How we’re rethinking work at Cloudflare with Cloudflare OS](https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/)
+- **CyberAgent** — [Launching the AIX Design Office and introducing its curriculum (Japanese)](https://developers.cyberagent.co.jp/blog/archives/67599/)
 
 ## Official Docs & Tools
 
