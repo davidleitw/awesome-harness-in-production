@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**150 篇文章 · 55 家公司 · 已讀 1 篇**
+**153 篇文章 · 55 家公司 · 已讀 1 篇**
 
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
@@ -98,6 +98,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 
 - **Vercel** — [介紹 eve](https://vercel.com/blog/introducing-eve)
 - **LangChain** — [用於公司內部 Coding Agents 的開源框架](https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents)
+- **GitHub** — [Copilot Fusion：程式開發 agents 排名第一，成本僅三分之一](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 
 ## Context 與知識
 
@@ -256,6 +257,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **LINE Yahoo** — [如何比較 Agent 的成本與成果（日文）](https://techblog.lycorp.co.jp/ja/20261111b)
 - **Pinterest** — [共享資金池、個人上限：Pinterest 如何為 AI 工具編列預算](https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae)
 - **freee** — [用數字回顧 freee 的 AI 驅動開發（後篇）（日文）](https://developers.freee.co.jp/entry/ai-driven-development-2025-report)
+- **Meta** — [從領域專業到 AI agents：Meta 如何大規模最佳化廣告推論叢集](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/)
 
 ## 組織導入與治理
 
@@ -280,6 +282,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Coinbase** — [Automating Figma-to-Code at Coinbase](https://www.coinbase.com/blog/automating-figma-to-code-at-coinbase)
 - **Spotify** — [寫程式已不再是限制：Spotify 如何為團隊與 agents 擴展開發者體驗](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 - **Cloudflare** — [我們如何透過 Cloudflare OS 重新思考 Cloudflare 的工作方式](https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/)
+- **CyberAgent** — [AIX 設計室的成立與課程介紹（日文）](https://developers.cyberagent.co.jp/blog/archives/67599/)
 
 ## 官方文件與工具
 
