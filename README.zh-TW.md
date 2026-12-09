@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**153 篇文章 · 55 家公司 · 已讀 1 篇**
+**159 篇文章 · 56 家公司 · 已讀 1 篇**
 
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
@@ -99,6 +99,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Vercel** — [介紹 eve](https://vercel.com/blog/introducing-eve)
 - **LangChain** — [用於公司內部 Coding Agents 的開源框架](https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents)
 - **GitHub** — [Copilot Fusion：程式開發 agents 排名第一，成本僅三分之一](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
+- **Anthropic** — [解開 agent harness 的束縛：該避免的常見反模式](https://claude.dev/blog/unhobbling-agent-harnesses/)
 
 ## Context 與知識
 
@@ -212,6 +213,9 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Figma** — [Figma 如何運用 Agents 提早找出安全弱點](https://www.figma.com/blog/how-figma-stays-ahead-of-vulnerabilities-with-agents/)
 - **Figma** — [我們如何運用 Agents 保護 Figma 的內部系統](https://www.figma.com/blog/how-we-secure-figmas-internal-systems-with-agents/)
 - **Netflix** — [以 Pensive AI 提升故障診斷的可靠性](https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015)
+- **Google Cloud** — [打造能證明修補有效、並從經驗中進步的 bug 修復 agent](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/)
+- **OpenAI** — [擴大協同回應重大資安漏洞的規模](https://openai.com/index/vulnerability-response-with-ai)
+- **Anthropic** — [我們的 PR 每 45 天翻倍：code review 如何跟上](https://claude.dev/blog/our-prs-doubled-every-45-days/)
 
 ## 背景／非同步 coding agent
 
@@ -258,6 +262,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Pinterest** — [共享資金池、個人上限：Pinterest 如何為 AI 工具編列預算](https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae)
 - **freee** — [用數字回顧 freee 的 AI 驅動開發（後篇）（日文）](https://developers.freee.co.jp/entry/ai-driven-development-2025-report)
 - **Meta** — [從領域專業到 AI agents：Meta 如何大規模最佳化廣告推論叢集](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/)
+- **Shopify** — [距離黑色星期五 90 天：用 Rust 重寫 Shopify 的 Storefront Renderer](https://shopify.engineering/rust)
 
 ## 組織導入與治理
 
@@ -283,6 +288,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Spotify** — [寫程式已不再是限制：Spotify 如何為團隊與 agents 擴展開發者體驗](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 - **Cloudflare** — [我們如何透過 Cloudflare OS 重新思考 Cloudflare 的工作方式](https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/)
 - **CyberAgent** — [AIX 設計室的成立與課程介紹（日文）](https://developers.cyberagent.co.jp/blog/archives/67599/)
+- **CyberAgent** — [非工程師如何用 Devin 把「工程師版 AI 番付」的事前檢查流程化（日文）](https://developers.cyberagent.co.jp/blog/archives/67912/)
 
 ## 官方文件與工具
 

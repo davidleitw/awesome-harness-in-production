@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**153 posts · 55 companies · 1 read**
+**159 posts · 56 companies · 1 read**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
@@ -99,6 +99,7 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **Vercel** — [Introducing eve](https://vercel.com/blog/introducing-eve)
 - **LangChain** — [Open SWE: An Open-Source Framework for Internal Coding Agents](https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents)
 - **GitHub** — [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
+- **Anthropic** — [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/)
 
 ## Context & Knowledge
 
@@ -212,6 +213,9 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Figma** — [How Figma Stays Ahead of Vulnerabilities With Agents](https://www.figma.com/blog/how-figma-stays-ahead-of-vulnerabilities-with-agents/)
 - **Figma** — [How we secure Figma’s internal systems with agents](https://www.figma.com/blog/how-we-secure-figmas-internal-systems-with-agents/)
 - **Netflix** — [Making Failure Diagnosis Reliable with Pensive AI](https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015)
+- **Google Cloud** — [Building a bug-fixing agent that proves its patches and gets better as it learns](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/)
+- **OpenAI** — [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
+- **Anthropic** — [Our PRs doubled every 45 days. Here's how code review kept up.](https://claude.dev/blog/our-prs-doubled-every-45-days/)
 
 ## Background & Async Coding Agents
 
@@ -258,6 +262,7 @@ What happens once usage grows: cost, migrations, tech-debt cleanup, platform ope
 - **Pinterest** — [Shared Pools, Individual Limits: How Pinterest Budgets AI Tools](https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae)
 - **freee** — [freee's AI-driven development in numbers (part 2) (Japanese)](https://developers.freee.co.jp/entry/ai-driven-development-2025-report)
 - **Meta** — [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/)
+- **Shopify** — [90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust](https://shopify.engineering/rust)
 
 ## Organizational Adoption & Governance
 
@@ -283,6 +288,7 @@ How teams roll agents out, govern them, and run an AI-native engineering org.
 - **Spotify** — [Coding Is No Longer the Constraint: Scaling Developer Experience to Teams and Agents at Spotify](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 - **Cloudflare** — [How we’re rethinking work at Cloudflare with Cloudflare OS](https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/)
 - **CyberAgent** — [Launching the AIX Design Office and introducing its curriculum (Japanese)](https://developers.cyberagent.co.jp/blog/archives/67599/)
+- **CyberAgent** — [How a Non-Engineer Built the Pre-Check for the Engineer AI Banzuke Rankings with Devin (Japanese)](https://developers.cyberagent.co.jp/blog/archives/67912/)
 
 ## Official Docs & Tools
 
