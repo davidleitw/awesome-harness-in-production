@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**159 篇文章 · 56 家公司 · 已讀 1 篇**
+**166 篇文章 · 56 家公司 · 已讀 1 篇**
 
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
@@ -93,6 +93,8 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Stripe** — [Stripe 的付款方式工廠：協調 Agents，完成重複但各有差異的整合](https://stripe.dev/blog/stripes-payment-method-factory-orchestrating-agents-for-repeated-custom-integrations)
 - **Cognition** — [哪些多 Agent 模式在實務中有效](https://cognition.com/blog/multi-agents-working)
 - **Cognition** — [歷史對照：多 Agent 的上下文與決策一致性](https://cognition.com/blog/dont-build-multi-agents)
+- **Anthropic** — [我們如何打造多 agent 研究系統](https://www.anthropic.com/research/multi-agent-research-system)
+- **Anthropic** — [打造有效的 AI agents](https://www.anthropic.com/research/building-effective-agents)
 
 ### 開源框架
 
@@ -115,6 +117,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Salesforce** — [強化 AI Agents：20 分鐘建立以 Git 為基礎的工程知識框架](https://engineering.salesforce.com/supercharging-ai-agents-build-a-git-based-engineering-knowledge-framework-in-20-minutes/)
 - **Stripe** — [對 AI agent 輕聲細語是沒用的](https://stripe.dev/blog/ai-steering-experiments)
 - **Mercari** — [馴服 Mercari Web monorepo 裡的 agents](https://engineering.mercari.com/en/blog/entry/20251030-taming-agents-in-the-mercari-web-monorepo/)
+- **Anthropic** — [用 agents 為 agents 開發好用的工具](https://www.anthropic.com/research/writing-tools-for-agents)
 
 ### 記憶與知識檢索
 
@@ -122,6 +125,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Meta** — [Meta 如何用 AI 梳理大規模資料 Pipeline 中的隱性團隊知識](https://engineering.fb.com/2026/04/06/developer-tools/how-meta-used-ai-to-map-tribal-knowledge-in-large-scale-data-pipelines/)
 - **GitHub** — [為 GitHub Copilot 打造 agentic 記憶系統](https://github.blog/ai-and-ml/github-copilot/building-an-agentic-memory-system-for-github-copilot/)
 - **LINE Yahoo** — [把團隊的記憶變成可搜尋之後，就能把整個任務交給 AI 了（日文）](https://techblog.lycorp.co.jp/ja/20260929a)
+- **Anthropic** — [agent 記憶的組成](https://www.anthropic.com/research/components-of-agent-memory)
 
 ### Context engineering 與工作流程
 
@@ -131,6 +135,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Microsoft** — [在 Microsoft 為複雜人資工作調校 AI agents](https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/)
 - **Manus** — [AI agents 的 context engineering：打造 Manus 學到的經驗](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus)
 - **HumanLayer** — [給 coding agents 的進階 context 工程](https://www.humanlayer.dev/blog/advanced-context-engineering)
+- **Anthropic** — [AI agents 的有效 context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
 
 ## 執行環境與沙箱
 
@@ -162,6 +167,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **DoorDash** — [How DoorDash Built a Centralized Gateway for AI Agent-Tool Access](https://careersatdoordash.com/blog/how-doordash-built-a-centralized-gateway-for-ai-agent-tool-access/)
 - **LINE Yahoo** — [Flava MCP Hub 的歷程：為 AI 時代鋪設管線（日文）](https://techblog.lycorp.co.jp/ja/20261203a)
 - **freee** — [邁向 AI 驅動開發，freee 如何讓開發環境進化？（前篇）（日文）](https://developers.freee.co.jp/entry/ai-driven-development-01)
+- **Anthropic** — [用 MCP 執行程式碼，打造更有效率的 agents](https://www.anthropic.com/research/code-execution-with-mcp)
 
 ### 安全、身分與隔離
 
@@ -207,6 +213,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Anthropic** — [關於近期 Claude Code 品質回報的說明](https://www.anthropic.com/engineering/april-23-postmortem)
 - **Anthropic** — [量化 agentic coding eval 中的基礎設施雜訊](https://www.anthropic.com/engineering/infrastructure-noise)
 - **Ramp** — [把瀏覽器自動化當成程式碼最佳化問題](https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem)
+- **Anthropic** — [搞懂 AI agents 的 evals](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
 
 ### 資安與故障診斷
 
