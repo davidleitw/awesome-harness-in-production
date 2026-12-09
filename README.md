@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**159 posts · 56 companies · 1 read**
+**166 posts · 56 companies · 1 read**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
@@ -93,6 +93,8 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **Stripe** — [Stripe’s Payment Method Factory: Orchestrating agents for repeated, custom integrations](https://stripe.dev/blog/stripes-payment-method-factory-orchestrating-agents-for-repeated-custom-integrations)
 - **Cognition** — [Multi-Agents: What's Actually Working](https://cognition.com/blog/multi-agents-working)
 - **Cognition** — [Don’t Build Multi-Agents](https://cognition.com/blog/dont-build-multi-agents)
+- **Anthropic** — [How we built our multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system)
+- **Anthropic** — [Building effective AI agents](https://www.anthropic.com/research/building-effective-agents)
 
 ### Open-source frameworks
 
@@ -115,6 +117,7 @@ Getting company knowledge, playbooks, and skills (AGENTS.md and the like) into t
 - **Salesforce** — [Supercharging AI Agents: Build a Git-Based Engineering Knowledge Framework in 20 Minutes](https://engineering.salesforce.com/supercharging-ai-agents-build-a-git-based-engineering-knowledge-framework-in-20-minutes/)
 - **Stripe** — [You can't whisper at an AI agent](https://stripe.dev/blog/ai-steering-experiments)
 - **Mercari** — [Taming Agents in the Mercari Web Monorepo](https://engineering.mercari.com/en/blog/entry/20251030-taming-agents-in-the-mercari-web-monorepo/)
+- **Anthropic** — [Writing effective tools for agents — with agents](https://www.anthropic.com/research/writing-tools-for-agents)
 
 ### Memory and knowledge retrieval
 
@@ -122,6 +125,7 @@ Getting company knowledge, playbooks, and skills (AGENTS.md and the like) into t
 - **Meta** — [How Meta Used AI to Map Tribal Knowledge in Large-Scale Data Pipelines](https://engineering.fb.com/2026/04/06/developer-tools/how-meta-used-ai-to-map-tribal-knowledge-in-large-scale-data-pipelines/)
 - **GitHub** — [Building an agentic memory system for GitHub Copilot](https://github.blog/ai-and-ml/github-copilot/building-an-agentic-memory-system-for-github-copilot/)
 - **LINE Yahoo** — [Making team memory searchable let us hand whole tasks to AI (Japanese)](https://techblog.lycorp.co.jp/ja/20260929a)
+- **Anthropic** — [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)
 
 ### Context engineering and workflows
 
@@ -131,6 +135,7 @@ Getting company knowledge, playbooks, and skills (AGENTS.md and the like) into t
 - **Microsoft** — [Tuning AI agents for complex HR work at Microsoft](https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/)
 - **Manus** — [Context Engineering for AI Agents: Lessons from Building Manus](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus)
 - **HumanLayer** — [Advanced Context Engineering for Coding Agents](https://www.humanlayer.dev/blog/advanced-context-engineering)
+- **Anthropic** — [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
 
 ## Execution Environments & Sandboxes
 
@@ -162,6 +167,7 @@ Remote dev environments, sandboxes, MCP gateways, identity and isolation: the la
 - **DoorDash** — [How DoorDash Built a Centralized Gateway for AI Agent-Tool Access](https://careersatdoordash.com/blog/how-doordash-built-a-centralized-gateway-for-ai-agent-tool-access/)
 - **LINE Yahoo** — [The story of Flava MCP Hub: laying the plumbing for the AI era (Japanese)](https://techblog.lycorp.co.jp/ja/20261203a)
 - **freee** — [Toward AI-driven development: how freee is evolving its dev environment (part 1) (Japanese)](https://developers.freee.co.jp/entry/ai-driven-development-01)
+- **Anthropic** — [Code execution with MCP: Building more efficient agents](https://www.anthropic.com/research/code-execution-with-mcp)
 
 ### Security, identity and isolation
 
@@ -207,6 +213,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Anthropic** — [An update on recent Claude Code quality reports](https://www.anthropic.com/engineering/april-23-postmortem)
 - **Anthropic** — [Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/engineering/infrastructure-noise)
 - **Ramp** — [Browser Automation as a Code Optimization Problem](https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem)
+- **Anthropic** — [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
 
 ### Security and failure diagnosis
 
