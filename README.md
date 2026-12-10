@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**166 posts · 56 companies · 1 read**
+**169 posts · 56 companies · 1 read**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
@@ -102,6 +102,7 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **LangChain** — [Open SWE: An Open-Source Framework for Internal Coding Agents](https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents)
 - **GitHub** — [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 - **Anthropic** — [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/)
+- **Cloudflare** — [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
 
 ## Context & Knowledge
 
@@ -223,6 +224,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Google Cloud** — [Building a bug-fixing agent that proves its patches and gets better as it learns](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/)
 - **OpenAI** — [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
 - **Anthropic** — [Our PRs doubled every 45 days. Here's how code review kept up.](https://claude.dev/blog/our-prs-doubled-every-45-days/)
+- **Grab** — [Part 1: Grading an analytics agent like an exam](https://engineering.grab.com/part-1-grading-an-analytics-agent)
 
 ## Background & Async Coding Agents
 
@@ -238,6 +240,7 @@ Coding agents that leave the laptop, run in the background for a long time, and 
 - **OpenAI** — [Run long horizon tasks with Codex](https://developers.openai.com/blog/run-long-horizon-tasks-with-codex/)
 - **Anthropic** — [Building a C compiler with a team of parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler)
 - **SmartHR** — [AI-driven development: velocity 2x in a year, then 5x in a month (Japanese)](https://tech.smarthr.jp/entry/2026/12/02/170145)
+- **Slack** — [Speck: We moved the agent, not the work](https://slack.engineering/speck-we-moved-the-agent-not-the-work/)
 
 ## Scale, Operations & Cost
 
