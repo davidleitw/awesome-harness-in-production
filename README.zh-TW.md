@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**166 篇文章 · 56 家公司 · 已讀 1 篇**
+**169 篇文章 · 56 家公司 · 已讀 1 篇**
 
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
@@ -102,6 +102,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **LangChain** — [用於公司內部 Coding Agents 的開源框架](https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents)
 - **GitHub** — [Copilot Fusion：程式開發 agents 排名第一，成本僅三分之一](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 - **Anthropic** — [解開 agent harness 的束縛：該避免的常見反模式](https://claude.dev/blog/unhobbling-agent-harnesses/)
+- **Cloudflare** — [開源全新的 security-audit skill：根據我們找到與漏掉的 bug 打造](https://blog.cloudflare.com/new-security-audit-skill/)
 
 ## Context 與知識
 
@@ -223,6 +224,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Google Cloud** — [打造能證明修補有效、並從經驗中進步的 bug 修復 agent](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/)
 - **OpenAI** — [擴大協同回應重大資安漏洞的規模](https://openai.com/index/vulnerability-response-with-ai)
 - **Anthropic** — [我們的 PR 每 45 天翻倍：code review 如何跟上](https://claude.dev/blog/our-prs-doubled-every-45-days/)
+- **Grab** — [第 1 部分：像考試一樣為分析型 agent 評分](https://engineering.grab.com/part-1-grading-an-analytics-agent)
 
 ## 背景／非同步 coding agent
 
@@ -238,6 +240,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **OpenAI** — [用 Codex 執行長時間任務](https://developers.openai.com/blog/run-long-horizon-tasks-with-codex/)
 - **Anthropic** — [用一組平行運作的 Claude 打造 C 編譯器](https://www.anthropic.com/engineering/building-c-compiler)
 - **SmartHR** — [靠 AI 驅動開發，velocity 花一年翻倍、接著一個月變成五倍：開發流程自動化，以及跨入需求定義階段（日文）](https://tech.smarthr.jp/entry/2026/12/02/170145)
+- **Slack** — [Speck：我們把 agent 搬到工作所在之處，而不是把工作搬走](https://slack.engineering/speck-we-moved-the-agent-not-the-work/)
 
 ## 規模化營運與成本
 
