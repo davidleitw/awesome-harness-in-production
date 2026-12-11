@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**169 篇文章 · 56 家公司 · 已讀 1 篇**
+**172 篇文章 · 57 家公司 · 已讀 1 篇**
 
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
@@ -103,6 +103,8 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **GitHub** — [Copilot Fusion：程式開發 agents 排名第一，成本僅三分之一](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 - **Anthropic** — [解開 agent harness 的束縛：該避免的常見反模式](https://claude.dev/blog/unhobbling-agent-harnesses/)
 - **Cloudflare** — [開源全新的 security-audit skill：根據我們找到與漏掉的 bug 打造](https://blog.cloudflare.com/new-security-audit-skill/)
+- **Meituan** — [讓 Agent「看懂」業務資料：本體（Ontology）在搜尋營運中的探索與實踐（簡體中文）](https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html)
+- **Salesforce** — [自主式 AI agents 解鎖隱藏的效能提升：serving 吞吐量提升 3 倍、訓練記憶體減少 39%](https://engineering.salesforce.com/autonomous-ai-agents-unlock-hidden-performance-gains-3x-serving-throughput-39-less-training-memory/)
 
 ## Context 與知識
 
@@ -225,6 +227,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **OpenAI** — [擴大協同回應重大資安漏洞的規模](https://openai.com/index/vulnerability-response-with-ai)
 - **Anthropic** — [我們的 PR 每 45 天翻倍：code review 如何跟上](https://claude.dev/blog/our-prs-doubled-every-45-days/)
 - **Grab** — [第 1 部分：像考試一樣為分析型 agent 評分](https://engineering.grab.com/part-1-grading-an-analytics-agent)
+- **Microsoft (VS Code)** — [VS Code Sweeper：審查 25,000 個 issue，以及我們何時讓 bot 關閉一個 issue](https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper)
 
 ## 背景／非同步 coding agent
 

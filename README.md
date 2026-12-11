@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**169 posts · 56 companies · 1 read**
+**172 posts · 57 companies · 1 read**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
@@ -103,6 +103,8 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **GitHub** — [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 - **Anthropic** — [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/)
 - **Cloudflare** — [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
+- **Meituan** — [让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践 (Chinese)](https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html)
+- **Salesforce** — [Autonomous AI Agents Unlock Hidden Performance Gains: 3x Serving Throughput, 39% Less Training Memory](https://engineering.salesforce.com/autonomous-ai-agents-unlock-hidden-performance-gains-3x-serving-throughput-39-less-training-memory/)
 
 ## Context & Knowledge
 
@@ -225,6 +227,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **OpenAI** — [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
 - **Anthropic** — [Our PRs doubled every 45 days. Here's how code review kept up.](https://claude.dev/blog/our-prs-doubled-every-45-days/)
 - **Grab** — [Part 1: Grading an analytics agent like an exam](https://engineering.grab.com/part-1-grading-an-analytics-agent)
+- **Microsoft (VS Code)** — [VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one](https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper)
 
 ## Background & Async Coding Agents
 
