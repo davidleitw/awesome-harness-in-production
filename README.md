@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**172 posts · 57 companies · 1 read**
+**176 posts · 57 companies · 1 read**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
@@ -67,6 +67,7 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **CyberAgent** — [Product development with two engineers x AI: a setup where AI leads more than half the dev process (Japanese)](https://developers.cyberagent.co.jp/blog/archives/62110/)
 - **ZOZO** — [Making AI-driven development an org standard with two commands: Claude Code x Codex from design to test (Japanese)](https://techblog.zozo.com/entry/ai-development-two-commands)
 - **Xiaohongshu** — [AI writes code fast, so why isn't delivery faster? Xiaohongshu Muse's agentic architecture (Chinese)](https://www.infoq.cn/article/l88X1azz8wfwphDyECoP)
+- **Pinterest** — [Building an internal data science agent at Pinterest](https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4)
 
 ### Inside product harnesses
 
@@ -95,6 +96,7 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **Cognition** — [Don’t Build Multi-Agents](https://cognition.com/blog/dont-build-multi-agents)
 - **Anthropic** — [How we built our multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system)
 - **Anthropic** — [Building effective AI agents](https://www.anthropic.com/research/building-effective-agents)
+- **Google Cloud** — [Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding](https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/)
 
 ### Open-source frameworks
 
@@ -292,6 +294,8 @@ How teams roll agents out, govern them, and run an AI-native engineering org.
 - **Salesforce** — [Embracing AI: How Writing Less Code Accelerated Engineering by 10x](https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/)
 - **LINE Yahoo** — [From legacy project to AI-driven project: an AX roadmap (Japanese)](https://techblog.lycorp.co.jp/ja/20260706b)
 - **Kuaishou** — [3 years, 10,000 engineers: Kuaishou's tech team on its AI R&D paradigm shift (Chinese)](https://www.infoq.cn/article/9rX1Ov951gKtaTmQb8Jq)
+- **CyberAgent** — [8 時間、ひたすら AI に向き合ってもらうために。AI Agent Arena Vol.2 でコーディングエージェント向けのモデルを Amazon Bedrock 経由で提供した話 (Japanese)](https://developers.cyberagent.co.jp/blog/archives/68288/)
+- **CyberAgent** — [「配って終わり」にしない。データで回すサイバーエージェントの全社AI運用 (Japanese)](https://developers.cyberagent.co.jp/blog/archives/68087/)
 
 ### Developer tools and experience
 
