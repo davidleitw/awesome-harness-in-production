@@ -6,7 +6,9 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**171 篇文章 · 56 家公司 · 已讀 1 篇**
+**158 篇文章 · 56 家公司 · 已讀 1 篇**
+
+文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
@@ -24,8 +26,8 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - [背景／非同步 coding agent](#背景非同步-coding-agent)
 - [規模化營運與成本](#規模化營運與成本)
 - [組織導入與治理](#組織導入與治理)
-- [官方文件與工具](#官方文件與工具)
 - [🥔 Poteto](#-poteto)
+- [附錄：官方文件與工具（參考用，不計入文章數）](#附錄官方文件與工具參考用不計入文章數)
 
 ## 從這裡開始
 
@@ -113,11 +115,10 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 
 ### 規則檔、skill 與工具
 
-- **LinkedIn** — [具備情境的 Agent 工作手冊與工具：LinkedIn 如何讓 AI Coding Agents 理解組織知識](https://www.linkedin.com/blog/engineering/ai/contextual-agent-playbooks-and-tools-how-linkedin-gave-ai-coding-agents-organizational-context)
+- **LinkedIn** — [具備情境的 Agent 工作手冊與工具：LinkedIn 如何讓 AI Coding Agents 理解組織知識](https://www.linkedin.com/blog/engineering/ai/contextual-agent-playbooks-and-tools-how-linkedin-gave-ai-coding-agents-organizational-context) · [演講：500 項 Skills，零微調](https://ai.engineer/talks/9wZpvF3QleU-500-skills-zero-fine-tuning-linkedins-playbook)
 - **LINE Yahoo** — [以 APM 把 Skills、指示與 MCP 設定分發到團隊（日文）](https://techblog.lycorp.co.jp/ja/20260930a)
 - **Pinterest** — [工程師的 AI Skill 改善指南：建立測試流程，優化任意 Repo 或 Skill 的 Agent 表現](https://medium.com/pinterest-engineering/an-engineers-guide-to-better-ai-skills-implementing-a-testing-process-to-optimize-agent-a000c9c9abcd)
 - **Datadog** — [Datadog 如何為 Claude Code 打造「通用機床」](https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code)
-- **LinkedIn** — [500 項 Skills，零微調：LinkedIn 的 AI Agents 實作方法](https://ai.engineer/talks/9wZpvF3QleU-500-skills-zero-fine-tuning-linkedins-playbook)
 - **Salesforce** — [強化 AI Agents：20 分鐘建立以 Git 為基礎的工程知識框架](https://engineering.salesforce.com/supercharging-ai-agents-build-a-git-based-engineering-knowledge-framework-in-20-minutes/)
 - **Stripe** — [對 AI agent 輕聲細語是沒用的](https://stripe.dev/blog/ai-steering-experiments)
 - **Mercari** — [馴服 Mercari Web monorepo 裡的 agents](https://engineering.mercari.com/en/blog/entry/20251030-taming-agents-in-the-mercari-web-monorepo/)
@@ -225,7 +226,6 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Figma** — [我們如何運用 Agents 保護 Figma 的內部系統](https://www.figma.com/blog/how-we-secure-figmas-internal-systems-with-agents/)
 - **Netflix** — [以 Pensive AI 提升故障診斷的可靠性](https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015)
 - **Google Cloud** — [打造能證明修補有效、並從經驗中進步的 bug 修復 agent](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/)
-- **OpenAI** — [擴大協同回應重大資安漏洞的規模](https://openai.com/index/vulnerability-response-with-ai)
 - **Anthropic** — [我們的 PR 每 45 天翻倍：code review 如何跟上](https://claude.dev/blog/our-prs-doubled-every-45-days/)
 - **Grab** — [第 1 部分：像考試一樣為分析型 agent 評分](https://engineering.grab.com/part-1-grading-an-analytics-agent)
 - **Microsoft (VS Code)** — [VS Code Sweeper：審查 25,000 個 issue，以及我們何時讓 bot 關閉一個 issue](https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper)
@@ -256,7 +256,6 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Grab** — [Agent 平台第一篇：我們如何協助 Grab 大規模建置與執行 AI Agents](https://engineering.grab.com/how-grab-builds-and-runs-ai-agents-at-scale)
 - **Salesforce** — [Salesforce 如何將大規模 AI 生產力導入日常運作](https://engineering.salesforce.com/how-salesforce-engineering-operationalized-ai-productivity-at-scale/)
 - **Harness** — [當寫程式不再是瓶頸：為 AI Agents 擴充原始碼版本控制與 CI](https://www.harness.io/blog/when-code-stops-being-the-bottleneck)
-- **Salesforce** — [以 AI 落實 SLO：5 分鐘內偵測服務效能衰退](https://engineering.salesforce.com/operationalizing-slos-with-ai-service-degradation-detection-in-under-5-minutes/)
 
 ### 程式遷移與技術債
 
@@ -302,16 +301,6 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Spotify** — [寫程式已不再是限制：Spotify 如何為團隊與 agents 擴展開發者體驗](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 - **Cloudflare** — [我們如何透過 Cloudflare OS 重新思考 Cloudflare 的工作方式](https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/)
 
-## 官方文件與工具
-
-產品官方文件、開源工具與安裝指南（持續更新的活文件）。
-
-- **Shopify** — [Shopify Roast：結構化 AI 工作流專案](https://github.com/Shopify/roast) · [v1.0.0 發布](https://github.com/Shopify/roast/releases/tag/v1.0.0)
-- **LangChain** — [LangChain Open SWE 開源專案](https://github.com/langchain-ai/open-swe) · [安裝指南](https://github.com/langchain-ai/open-swe/blob/main/docs/INSTALLATION.md)
-- **Anthropic** — [Claude Code 術語表](https://code.claude.com/docs/en/glossary)
-- **Anthropic** — [透過 Skills 擴充 Claude 的能力](https://code.claude.com/docs/en/skills)
-- **Anthropic** — [透過 MCP 將 Claude Code 連接到工具](https://code.claude.com/docs/en/mcp)
-
 ## 🥔 Poteto
 
 Lauren Tan（poteto），[pstack](https://github.com/cursor/plugins/tree/main/pstack) 的作者，寫怎麼讓 agent 自己驗證成果：實際操作 app、留下影片和截圖當證據，糾正過的事寫成自動檢查。
@@ -319,6 +308,16 @@ Lauren Tan（poteto），[pstack](https://github.com/cursor/plugins/tree/main/ps
 - **Cursor** — [可以信任的迴圈](https://x.com/poteto/status/2069824386283319343) · [前篇：我怎麼用 Cursor](https://x.com/poteto/status/2058975157503570132)
 - **SpaceXSI** — [pstack 完整指南（上）：讓 agent 自己驗證](https://x.com/poteto/status/2094457600259842065) · [下篇：用程式碼做規劃](https://x.com/poteto/status/2097732320606507506)
 - **SpaceXSI** — [所有程式碼都是垃圾（除了我的）（演講）](https://www.youtube.com/watch?v=O_zcc6Xl12g)
+
+## 附錄：官方文件與工具（參考用，不計入文章數）
+
+以下是官方產品文件、開源工具與安裝指南（持續更新的活文件），僅供參考，不計入上方的文章數。
+
+- **Shopify** — [Shopify Roast：結構化 AI 工作流專案](https://github.com/Shopify/roast) · [v1.0.0 發布](https://github.com/Shopify/roast/releases/tag/v1.0.0)
+- **LangChain** — [LangChain Open SWE 開源專案](https://github.com/langchain-ai/open-swe) · [安裝指南](https://github.com/langchain-ai/open-swe/blob/main/docs/INSTALLATION.md)
+- **Anthropic** — [Claude Code 術語表](https://code.claude.com/docs/en/glossary)
+- **Anthropic** — [透過 Skills 擴充 Claude 的能力](https://code.claude.com/docs/en/skills)
+- **Anthropic** — [透過 MCP 將 Claude Code 連接到工具](https://code.claude.com/docs/en/mcp)
 
 ## 授權
 
