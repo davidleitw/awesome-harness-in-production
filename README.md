@@ -6,7 +6,9 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**171 posts · 56 companies · 1 read**
+**158 posts · 56 companies · 1 read**
+
+How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
@@ -24,8 +26,8 @@ A harness is everything around the model: the environment the agent runs in, the
 - [Background & Async Coding Agents](#background--async-coding-agents)
 - [Scale, Operations & Cost](#scale-operations--cost)
 - [Organizational Adoption & Governance](#organizational-adoption--governance)
-- [Official Docs & Tools](#official-docs--tools)
 - [🥔 Poteto](#-poteto)
+- [Appendix: Official Docs & Tools (reference, not counted in the post total)](#appendix-official-docs--tools-reference-not-counted-in-the-post-total)
 
 ## Start here
 
@@ -113,11 +115,10 @@ Getting company knowledge, playbooks, and skills (AGENTS.md and the like) into t
 
 ### Rules files, skills and tools
 
-- **LinkedIn** — [Contextual agent playbooks and tools: How LinkedIn gave AI coding agents organizational context](https://www.linkedin.com/blog/engineering/ai/contextual-agent-playbooks-and-tools-how-linkedin-gave-ai-coding-agents-organizational-context)
+- **LinkedIn** — [Contextual agent playbooks and tools: How LinkedIn gave AI coding agents organizational context](https://www.linkedin.com/blog/engineering/ai/contextual-agent-playbooks-and-tools-how-linkedin-gave-ai-coding-agents-organizational-context) · [Talk: 500 Skills, Zero Fine-Tuning](https://ai.engineer/talks/9wZpvF3QleU-500-skills-zero-fine-tuning-linkedins-playbook)
 - **LINE Yahoo** — [Turning personal AI agent setups into team assets: distributing skills, instructions, and MCP with APM across editors (Japanese)](https://techblog.lycorp.co.jp/ja/20260930a)
 - **Pinterest** — [An Engineer’s Guide to Better AI Skills: Implementing a Testing Process to Optimize Agent Performance in Any Repository or Skill](https://medium.com/pinterest-engineering/an-engineers-guide-to-better-ai-skills-implementing-a-testing-process-to-optimize-agent-a000c9c9abcd)
 - **Datadog** — [How Datadog built a “universal machine tool” for Claude Code](https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code)
-- **LinkedIn** — [500 Skills, Zero Fine-Tuning: LinkedIn’s Playbook for AI Agents](https://ai.engineer/talks/9wZpvF3QleU-500-skills-zero-fine-tuning-linkedins-playbook)
 - **Salesforce** — [Supercharging AI Agents: Build a Git-Based Engineering Knowledge Framework in 20 Minutes](https://engineering.salesforce.com/supercharging-ai-agents-build-a-git-based-engineering-knowledge-framework-in-20-minutes/)
 - **Stripe** — [You can't whisper at an AI agent](https://stripe.dev/blog/ai-steering-experiments)
 - **Mercari** — [Taming Agents in the Mercari Web Monorepo](https://engineering.mercari.com/en/blog/entry/20251030-taming-agents-in-the-mercari-web-monorepo/)
@@ -225,7 +226,6 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Figma** — [How we secure Figma’s internal systems with agents](https://www.figma.com/blog/how-we-secure-figmas-internal-systems-with-agents/)
 - **Netflix** — [Making Failure Diagnosis Reliable with Pensive AI](https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015)
 - **Google Cloud** — [Building a bug-fixing agent that proves its patches and gets better as it learns](https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/)
-- **OpenAI** — [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
 - **Anthropic** — [Our PRs doubled every 45 days. Here's how code review kept up.](https://claude.dev/blog/our-prs-doubled-every-45-days/)
 - **Grab** — [Part 1: Grading an analytics agent like an exam](https://engineering.grab.com/part-1-grading-an-analytics-agent)
 - **Microsoft (VS Code)** — [VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one](https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper)
@@ -256,7 +256,6 @@ What happens once usage grows: cost, migrations, tech-debt cleanup, platform ope
 - **Grab** — [Agent platform (Part 1): How we help Grab build and run AI agents at scale](https://engineering.grab.com/how-grab-builds-and-runs-ai-agents-at-scale)
 - **Salesforce** — [How Salesforce Operationalized AI Productivity at Scale](https://engineering.salesforce.com/how-salesforce-engineering-operationalized-ai-productivity-at-scale/)
 - **Harness** — [When Code Stops Being the Bottleneck: Scaling Source Control and CI for AI Agents](https://www.harness.io/blog/when-code-stops-being-the-bottleneck)
-- **Salesforce** — [Operationalizing SLOs with AI: Service Degradation Detection in Under 5 Minutes](https://engineering.salesforce.com/operationalizing-slos-with-ai-service-degradation-detection-in-under-5-minutes/)
 
 ### Code migrations and tech debt
 
@@ -302,16 +301,6 @@ How teams roll agents out, govern them, and run an AI-native engineering org.
 - **Spotify** — [Coding Is No Longer the Constraint: Scaling Developer Experience to Teams and Agents at Spotify](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 - **Cloudflare** — [How we’re rethinking work at Cloudflare with Cloudflare OS](https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/)
 
-## Official Docs & Tools
-
-Official product docs, open-source tools, and setup guides (living documents).
-
-- **Shopify** — [Shopify/roast](https://github.com/Shopify/roast) · [v1.0.0 release](https://github.com/Shopify/roast/releases/tag/v1.0.0)
-- **LangChain** — [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe) · [Installation guide](https://github.com/langchain-ai/open-swe/blob/main/docs/INSTALLATION.md)
-- **Anthropic** — [Glossary](https://code.claude.com/docs/en/glossary)
-- **Anthropic** — [Extend Claude with skills](https://code.claude.com/docs/en/skills)
-- **Anthropic** — [Connect Claude Code to tools via MCP](https://code.claude.com/docs/en/mcp)
-
 ## 🥔 Poteto
 
 Lauren Tan (poteto), creator of [pstack](https://github.com/cursor/plugins/tree/main/pstack), on getting agents to verify their own work: driving the real app, leaving videos and screenshots as evidence, and turning every correction into an automated check.
@@ -319,6 +308,16 @@ Lauren Tan (poteto), creator of [pstack](https://github.com/cursor/plugins/tree/
 - **Cursor** — [Loops You Can Trust](https://x.com/poteto/status/2069824386283319343) · [Prequel: How I Use Cursor](https://x.com/poteto/status/2058975157503570132)
 - **SpaceXSI** — [The Complete Guide to pstack, Part 1](https://x.com/poteto/status/2094457600259842065) · [Part 2](https://x.com/poteto/status/2097732320606507506)
 - **SpaceXSI** — [All Code Is Slop (Except Mine) (talk)](https://www.youtube.com/watch?v=O_zcc6Xl12g)
+
+## Appendix: Official Docs & Tools (reference, not counted in the post total)
+
+Official product docs, open-source tools, and setup guides (living documents). These are reference links and are not counted in the post total above.
+
+- **Shopify** — [Shopify/roast](https://github.com/Shopify/roast) · [v1.0.0 release](https://github.com/Shopify/roast/releases/tag/v1.0.0)
+- **LangChain** — [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe) · [Installation guide](https://github.com/langchain-ai/open-swe/blob/main/docs/INSTALLATION.md)
+- **Anthropic** — [Glossary](https://code.claude.com/docs/en/glossary)
+- **Anthropic** — [Extend Claude with skills](https://code.claude.com/docs/en/skills)
+- **Anthropic** — [Connect Claude Code to tools via MCP](https://code.claude.com/docs/en/mcp)
 
 ## License
 
