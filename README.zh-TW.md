@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**176 篇文章 · 57 家公司 · 已讀 1 篇**
+**171 篇文章 · 56 家公司 · 已讀 1 篇**
 
 Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、可以呼叫哪些工具、做完的東西怎麼驗證和審查。這份清單收錄各家公司描述自己實際在用的 harness 的文章。
 
@@ -64,7 +64,6 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Sanity** — [「Hi @s」：我們如何打造公司的 Agent Harness](https://www.sanity.io/engineering/how-we-built-our-company-agent-harness)
 - **Airwallex** — [AirDev：我們如何教 AI agents 交付正式環境程式碼](https://careers.airwallex.com/blog/airdev-ai-agents/)
 - **LinkedIn** — [當 Agent 遇上瀏覽器：打造瀏覽器原生 Agent](https://www.linkedin.com/blog/engineering/ai/where-agents-meet-the-browser-building-a-browser-native-agent)
-- **CyberAgent** — [兩名工程師 × AI 撐起的產品開發：「開發流程有一半以上由 AI 主導」體制的實踐（日文）](https://developers.cyberagent.co.jp/blog/archives/62110/)
 - **ZOZO** — [用兩個指令把 AI 驅動開發變成組織標準：Claude Code × Codex 從設計做到測試（日文）](https://techblog.zozo.com/entry/ai-development-two-commands)
 - **Xiaohongshu** — [AI 寫程式碼飛快，為何交付沒有變快？小紅書 Muse 的 Agentic 架構實踐（簡體中文）](https://www.infoq.cn/article/l88X1azz8wfwphDyECoP)
 - **Pinterest** — [在 Pinterest 打造內部資料科學 agent](https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4)
@@ -294,8 +293,6 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Salesforce** — [擁抱 AI：少寫程式碼如何讓工程速度提升 10 倍](https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/)
 - **LINE Yahoo** — [從老舊專案轉型為 AI 主導型專案的 AX 路線圖（日文）](https://techblog.lycorp.co.jp/ja/20260706b)
 - **Kuaishou** — [3 年、1 萬人，快手技術團隊首次有系統地揭露 AI 研發典範升級歷程（簡體中文）](https://www.infoq.cn/article/9rX1Ov951gKtaTmQb8Jq)
-- **CyberAgent** — [為了讓大家連續 8 小時專心面對 AI：在 AI Agent Arena Vol.2 透過 Amazon Bedrock 提供 coding agent 模型的做法（日文）](https://developers.cyberagent.co.jp/blog/archives/68288/)
-- **CyberAgent** — [不要「發完就結束」：CyberAgent 以資料驅動的全公司 AI 營運（日文）](https://developers.cyberagent.co.jp/blog/archives/68087/)
 
 ### 開發工具與體驗
 
@@ -304,8 +301,6 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Coinbase** — [Automating Figma-to-Code at Coinbase](https://www.coinbase.com/blog/automating-figma-to-code-at-coinbase)
 - **Spotify** — [寫程式已不再是限制：Spotify 如何為團隊與 agents 擴展開發者體驗](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 - **Cloudflare** — [我們如何透過 Cloudflare OS 重新思考 Cloudflare 的工作方式](https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/)
-- **CyberAgent** — [AIX 設計室的成立與課程介紹（日文）](https://developers.cyberagent.co.jp/blog/archives/67599/)
-- **CyberAgent** — [非工程師如何用 Devin 把「工程師版 AI 番付」的事前檢查流程化（日文）](https://developers.cyberagent.co.jp/blog/archives/67912/)
 
 ## 官方文件與工具
 

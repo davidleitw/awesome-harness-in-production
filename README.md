@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**176 posts · 57 companies · 1 read**
+**171 posts · 56 companies · 1 read**
 
 A harness is everything around the model: the environment the agent runs in, the tools it can call, and how its work gets verified and reviewed. This list collects posts where companies describe the harness they actually run.
 
@@ -64,7 +64,6 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **Sanity** — [“Hi @s”: How we built our company agent harness](https://www.sanity.io/engineering/how-we-built-our-company-agent-harness)
 - **Airwallex** — [AirDev: How We Taught AI Agents to Ship Production Code](https://careers.airwallex.com/blog/airdev-ai-agents/)
 - **LinkedIn** — [Where Agents Meet the Browser: Building a Browser-Native Agent](https://www.linkedin.com/blog/engineering/ai/where-agents-meet-the-browser-building-a-browser-native-agent)
-- **CyberAgent** — [Product development with two engineers x AI: a setup where AI leads more than half the dev process (Japanese)](https://developers.cyberagent.co.jp/blog/archives/62110/)
 - **ZOZO** — [Making AI-driven development an org standard with two commands: Claude Code x Codex from design to test (Japanese)](https://techblog.zozo.com/entry/ai-development-two-commands)
 - **Xiaohongshu** — [AI writes code fast, so why isn't delivery faster? Xiaohongshu Muse's agentic architecture (Chinese)](https://www.infoq.cn/article/l88X1azz8wfwphDyECoP)
 - **Pinterest** — [Building an internal data science agent at Pinterest](https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4)
@@ -294,8 +293,6 @@ How teams roll agents out, govern them, and run an AI-native engineering org.
 - **Salesforce** — [Embracing AI: How Writing Less Code Accelerated Engineering by 10x](https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/)
 - **LINE Yahoo** — [From legacy project to AI-driven project: an AX roadmap (Japanese)](https://techblog.lycorp.co.jp/ja/20260706b)
 - **Kuaishou** — [3 years, 10,000 engineers: Kuaishou's tech team on its AI R&D paradigm shift (Chinese)](https://www.infoq.cn/article/9rX1Ov951gKtaTmQb8Jq)
-- **CyberAgent** — [8 時間、ひたすら AI に向き合ってもらうために。AI Agent Arena Vol.2 でコーディングエージェント向けのモデルを Amazon Bedrock 経由で提供した話 (Japanese)](https://developers.cyberagent.co.jp/blog/archives/68288/)
-- **CyberAgent** — [「配って終わり」にしない。データで回すサイバーエージェントの全社AI運用 (Japanese)](https://developers.cyberagent.co.jp/blog/archives/68087/)
 
 ### Developer tools and experience
 
@@ -304,8 +301,6 @@ How teams roll agents out, govern them, and run an AI-native engineering org.
 - **Coinbase** — [Automating Figma-to-Code at Coinbase](https://www.coinbase.com/blog/automating-figma-to-code-at-coinbase)
 - **Spotify** — [Coding Is No Longer the Constraint: Scaling Developer Experience to Teams and Agents at Spotify](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 - **Cloudflare** — [How we’re rethinking work at Cloudflare with Cloudflare OS](https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/)
-- **CyberAgent** — [Launching the AIX Design Office and introducing its curriculum (Japanese)](https://developers.cyberagent.co.jp/blog/archives/67599/)
-- **CyberAgent** — [How a Non-Engineer Built the Pre-Check for the Engineer AI Banzuke Rankings with Devin (Japanese)](https://developers.cyberagent.co.jp/blog/archives/67912/)
 
 ## Official Docs & Tools
 
