@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**158 篇文章 · 56 家公司 · 已讀 1 篇**
+**159 篇文章 · 56 家公司 · 已讀 1 篇**
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -229,6 +229,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Anthropic** — [我們的 PR 每 45 天翻倍：code review 如何跟上](https://claude.dev/blog/our-prs-doubled-every-45-days/)
 - **Grab** — [第 1 部分：像考試一樣為分析型 agent 評分](https://engineering.grab.com/part-1-grading-an-analytics-agent)
 - **Microsoft (VS Code)** — [VS Code Sweeper：審查 25,000 個 issue，以及我們何時讓 bot 關閉一個 issue](https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper)
+- **Meta** — [探索運用 AI 輔助發掘隱私漏洞](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/)
 
 ## 背景／非同步 coding agent
 
