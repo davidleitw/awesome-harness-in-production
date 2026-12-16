@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**159 posts · 56 companies · 1 read**
+**163 posts · 56 companies · 1 read**
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -69,6 +69,8 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **ZOZO** — [Making AI-driven development an org standard with two commands: Claude Code x Codex from design to test (Japanese)](https://techblog.zozo.com/entry/ai-development-two-commands)
 - **Xiaohongshu** — [AI writes code fast, so why isn't delivery faster? Xiaohongshu Muse's agentic architecture (Chinese)](https://www.infoq.cn/article/l88X1azz8wfwphDyECoP)
 - **Pinterest** — [Building an internal data science agent at Pinterest](https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4)
+- **ZOZO** — [AIエージェントによるモデル候補の探索 ── 任せたことと任せなかったこと (Japanese)](https://techblog.zozo.com/entry/ai-agent-model-exploration)
+- **Uber** — [From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber](https://www.uber.com/us/en/blog/ai-vibe-coding/)
 
 ### Inside product harnesses
 
@@ -163,6 +165,7 @@ Remote dev environments, sandboxes, MCP gateways, identity and isolation: the la
 - **GitHub** — [Under the hood: Security architecture of GitHub Agentic Workflows](https://github.blog/ai-and-ml/generative-ai/under-the-hood-security-architecture-of-github-agentic-workflows/)
 - **Anthropic** — [How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude)
 - **Cursor** — [Implementing a secure sandbox for local agents](https://cursor.com/blog/agent-sandboxing)
+- **Netflix** — [Isolating, observing and controlling AI agents](https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7)
 
 ### MCP gateways and tool access
 
@@ -257,6 +260,7 @@ What happens once usage grows: cost, migrations, tech-debt cleanup, platform ope
 - **Grab** — [Agent platform (Part 1): How we help Grab build and run AI agents at scale](https://engineering.grab.com/how-grab-builds-and-runs-ai-agents-at-scale)
 - **Salesforce** — [How Salesforce Operationalized AI Productivity at Scale](https://engineering.salesforce.com/how-salesforce-engineering-operationalized-ai-productivity-at-scale/)
 - **Harness** — [When Code Stops Being the Bottleneck: Scaling Source Control and CI for AI Agents](https://www.harness.io/blog/when-code-stops-being-the-bottleneck)
+- **Netflix** — [How Netflix Sees Inside GenAI Requests](https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a)
 
 ### Code migrations and tech debt
 

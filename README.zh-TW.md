@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**159 篇文章 · 56 家公司 · 已讀 1 篇**
+**163 篇文章 · 56 家公司 · 已讀 1 篇**
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -69,6 +69,8 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **ZOZO** — [用兩個指令把 AI 驅動開發變成組織標準：Claude Code × Codex 從設計做到測試（日文）](https://techblog.zozo.com/entry/ai-development-two-commands)
 - **Xiaohongshu** — [AI 寫程式碼飛快，為何交付沒有變快？小紅書 Muse 的 Agentic 架構實踐（簡體中文）](https://www.infoq.cn/article/l88X1azz8wfwphDyECoP)
 - **Pinterest** — [在 Pinterest 打造內部資料科學 agent](https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4)
+- **ZOZO** — [用 AI agent 探索候選模型：哪些事交給它，哪些事沒交給它（日文）](https://techblog.zozo.com/entry/ai-agent-model-exploration)
+- **Uber** — [從提示詞到解決方案：Uber 30,000 個由 AI 打造的應用程式背後的平台](https://www.uber.com/us/en/blog/ai-vibe-coding/)
 
 ### 產品 harness 的內部設計
 
@@ -163,6 +165,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **GitHub** — [深入解析 GitHub Agentic Workflows 的安全架構](https://github.blog/ai-and-ml/generative-ai/under-the-hood-security-architecture-of-github-agentic-workflows/)
 - **Anthropic** — [我們如何在各產品中限制 Claude 的行動範圍](https://www.anthropic.com/engineering/how-we-contain-claude)
 - **Cursor** — [為本機 agents 實作安全的 sandbox](https://cursor.com/blog/agent-sandboxing)
+- **Netflix** — [隔離、觀察與控制 AI agents](https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7)
 
 ### MCP 入口與工具存取
 
@@ -257,6 +260,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Grab** — [Agent 平台第一篇：我們如何協助 Grab 大規模建置與執行 AI Agents](https://engineering.grab.com/how-grab-builds-and-runs-ai-agents-at-scale)
 - **Salesforce** — [Salesforce 如何將大規模 AI 生產力導入日常運作](https://engineering.salesforce.com/how-salesforce-engineering-operationalized-ai-productivity-at-scale/)
 - **Harness** — [當寫程式不再是瓶頸：為 AI Agents 擴充原始碼版本控制與 CI](https://www.harness.io/blog/when-code-stops-being-the-bottleneck)
+- **Netflix** — [Netflix 如何看清 GenAI 請求的內部運作](https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a)
 
 ### 程式遷移與技術債
 
