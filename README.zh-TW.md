@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**166 篇文章 · 57 家公司 · 已讀 1 篇**
+**167 篇文章 · 57 家公司 · 已讀 1 篇**
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -184,6 +184,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Figma** — [我們如何保護 Figma 的多人協作 agent 平台](https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/)
 - **Mercari** — [以安全的 Devin 管理機制推動 Mercari 的 AI 運用](https://engineering.mercari.com/en/blog/entry/20260403-secure-devin-management/)
 - **LINE Yahoo** — [運用 LINE Yahoo AI Guardrails 實作外部護欄的完整指南（日文）](https://techblog.lycorp.co.jp/ja/20261216a)
+- **Uber** — [如何保護 AI agents：從實際部署中學到的經驗](https://www.uber.com/us/en/blog/securing-ai-agents/)
 
 ## 驗證、評測與 CI
 
