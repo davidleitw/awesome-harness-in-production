@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**163 posts · 56 companies · 1 read**
+**166 posts · 57 companies · 1 read**
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -183,6 +183,7 @@ Remote dev environments, sandboxes, MCP gateways, identity and isolation: the la
 - **Uber** — [Solving the Identity Crisis for AI Agents](https://www.uber.com/us/en/blog/solving-the-agent-identity-crisis/)
 - **Figma** — [How we secure Figma’s multiplayer agent platform](https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/)
 - **Mercari** — [Enabling AI usage at Mercari with Secure Devin Management](https://engineering.mercari.com/en/blog/entry/20260403-secure-devin-management/)
+- **LINE Yahoo** — [LINEヤフー AI Guardrailsで実践する外部ガードレール完全ガイド (Japanese)](https://techblog.lycorp.co.jp/ja/20261216a)
 
 ## Verification, Evals & CI
 
@@ -196,6 +197,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **DoorDash** — [How DoorDash built an AI code reviewer engineers actually listen to](https://careersatdoordash.com/blog/doordash-built-an-ai-code-reviewer-engineers-actually-listen-to/) · [Follow-up](https://careersatdoordash.com/blog/how-we-learned-to-trust-our-ai-code-reviewer-at-doordash/)
 - **GitHub** — [More agents, fewer blind spots: Inside GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
 - **Recruit** — [AI drafts the review, humans choose (Japanese)](https://blog.recruit.co.jp/data/articles/ai-review-skills/)
+- **JetBrains** — [Does Mixing AI Providers Improve Code Review?](https://blog.jetbrains.com/research/2026/12/multi-code-review/)
 
 ### Testing and feedback loops
 
@@ -222,6 +224,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Anthropic** — [Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/engineering/infrastructure-noise)
 - **Ramp** — [Browser Automation as a Code Optimization Problem](https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem)
 - **Anthropic** — [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
+- **Uber** — [Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests](https://www.uber.com/us/en/blog/uber-swe-benchmark/)
 
 ### Security and failure diagnosis
 
