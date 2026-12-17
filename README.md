@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**166 posts · 57 companies · 1 read**
+**167 posts · 57 companies · 1 read**
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -184,6 +184,7 @@ Remote dev environments, sandboxes, MCP gateways, identity and isolation: the la
 - **Figma** — [How we secure Figma’s multiplayer agent platform](https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/)
 - **Mercari** — [Enabling AI usage at Mercari with Secure Devin Management](https://engineering.mercari.com/en/blog/entry/20260403-secure-devin-management/)
 - **LINE Yahoo** — [LINEヤフー AI Guardrailsで実践する外部ガードレール完全ガイド (Japanese)](https://techblog.lycorp.co.jp/ja/20261216a)
+- **Uber** — [Securing AI Agents: Lessons From Real-World Deployment](https://www.uber.com/us/en/blog/securing-ai-agents/)
 
 ## Verification, Evals & CI
 
