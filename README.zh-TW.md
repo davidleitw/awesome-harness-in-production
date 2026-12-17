@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**163 篇文章 · 56 家公司 · 已讀 1 篇**
+**166 篇文章 · 57 家公司 · 已讀 1 篇**
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -183,6 +183,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Uber** — [解決 AI agents 的身分危機](https://www.uber.com/us/en/blog/solving-the-agent-identity-crisis/)
 - **Figma** — [我們如何保護 Figma 的多人協作 agent 平台](https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/)
 - **Mercari** — [以安全的 Devin 管理機制推動 Mercari 的 AI 運用](https://engineering.mercari.com/en/blog/entry/20260403-secure-devin-management/)
+- **LINE Yahoo** — [運用 LINE Yahoo AI Guardrails 實作外部護欄的完整指南（日文）](https://techblog.lycorp.co.jp/ja/20261216a)
 
 ## 驗證、評測與 CI
 
@@ -196,6 +197,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **DoorDash** — [DoorDash 如何打造工程師願意採納的 AI Code Reviewer](https://careersatdoordash.com/blog/doordash-built-an-ai-code-reviewer-engineers-actually-listen-to/) · [續篇](https://careersatdoordash.com/blog/how-we-learned-to-trust-our-ai-code-reviewer-at-doordash/)
 - **GitHub** — [更多 agents、更少盲點：深入 GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
 - **Recruit** — [審查意見由 AI 撰寫，由人挑選（日文）](https://blog.recruit.co.jp/data/articles/ai-review-skills/)
+- **JetBrains** — [混用不同的 AI 供應商能改善程式碼審查嗎？](https://blog.jetbrains.com/research/2026/12/multi-code-review/)
 
 ### 測試與回饋迴圈
 
@@ -222,6 +224,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Anthropic** — [量化 agentic coding eval 中的基礎設施雜訊](https://www.anthropic.com/engineering/infrastructure-noise)
 - **Ramp** — [把瀏覽器自動化當成程式碼最佳化問題](https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem)
 - **Anthropic** — [搞懂 AI agents 的 evals](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
+- **Uber** — [Uber SWE Benchmark：用我們自己已合併的 pull requests 為 coding agents 評分](https://www.uber.com/us/en/blog/uber-swe-benchmark/)
 
 ### 資安與故障診斷
 
