@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**167 篇文章 · 57 家公司 · 已讀 1 篇**
+**169 篇文章 · 57 家公司 · 已讀 1 篇**
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -143,6 +143,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Manus** — [AI agents 的 context engineering：打造 Manus 學到的經驗](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus)
 - **HumanLayer** — [給 coding agents 的進階 context 工程](https://www.humanlayer.dev/blog/advanced-context-engineering)
 - **Anthropic** — [AI agents 的有效 context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+- **Figma** — [我們如何為 AI agents 打造資料生態系](https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/)
 
 ## 執行環境與沙箱
 
@@ -301,6 +302,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Salesforce** — [擁抱 AI：少寫程式碼如何讓工程速度提升 10 倍](https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/)
 - **LINE Yahoo** — [從老舊專案轉型為 AI 主導型專案的 AX 路線圖（日文）](https://techblog.lycorp.co.jp/ja/20260706b)
 - **Kuaishou** — [3 年、1 萬人，快手技術團隊首次有系統地揭露 AI 研發典範升級歷程（簡體中文）](https://www.infoq.cn/article/9rX1Ov951gKtaTmQb8Jq)
+- **Microsoft** — [預設部署、治理內建：微軟如何用 AI 加速功能釋出](https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/)
 
 ### 開發工具與體驗
 

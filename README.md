@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**167 posts · 57 companies · 1 read**
+**169 posts · 57 companies · 1 read**
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -143,6 +143,7 @@ Getting company knowledge, playbooks, and skills (AGENTS.md and the like) into t
 - **Manus** — [Context Engineering for AI Agents: Lessons from Building Manus](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus)
 - **HumanLayer** — [Advanced Context Engineering for Coding Agents](https://www.humanlayer.dev/blog/advanced-context-engineering)
 - **Anthropic** — [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+- **Figma** — [How we built a data ecosystem for AI agents](https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/)
 
 ## Execution Environments & Sandboxes
 
@@ -301,6 +302,7 @@ How teams roll agents out, govern them, and run an AI-native engineering org.
 - **Salesforce** — [Embracing AI: How Writing Less Code Accelerated Engineering by 10x](https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/)
 - **LINE Yahoo** — [From legacy project to AI-driven project: an AX roadmap (Japanese)](https://techblog.lycorp.co.jp/ja/20260706b)
 - **Kuaishou** — [3 years, 10,000 engineers: Kuaishou's tech team on its AI R&D paradigm shift (Chinese)](https://www.infoq.cn/article/9rX1Ov951gKtaTmQb8Jq)
+- **Microsoft** — [Deployment by default, governance by design: Using AI to speed up feature releases at Microsoft](https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/)
 
 ### Developer tools and experience
 
