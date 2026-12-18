@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**169 篇文章 · 57 家公司 · 已讀 1 篇**
+**170 篇文章 · 57 家公司 · 已讀 1 篇**
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -91,6 +91,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Anthropic** — [為長時間執行的 Agents 設計有效的 Harness](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
 - **Anthropic** — [長時間應用程式開發的 Harness 設計](https://www.anthropic.com/research/harness-design-long-running-apps)
 - **Anthropic** — [擴充 Managed Agents：將推理核心與執行工具分離](https://www.anthropic.com/research/managed-agents)
+- **Anthropic** — [重新思考 Claude Code 的最佳實務](https://claude.dev/blog/rethinking-claude-code-best-practices/)
 
 ### 多 agent 與編排
 

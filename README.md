@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**169 posts · 57 companies · 1 read**
+**170 posts · 57 companies · 1 read**
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -91,6 +91,7 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **Anthropic** — [Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
 - **Anthropic** — [Harness design for long-running application development](https://www.anthropic.com/research/harness-design-long-running-apps)
 - **Anthropic** — [Scaling Managed Agents: Decoupling the brain from the hands](https://www.anthropic.com/research/managed-agents)
+- **Anthropic** — [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/)
 
 ### Multi-agent orchestration
 
