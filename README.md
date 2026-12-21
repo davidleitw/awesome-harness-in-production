@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**170 posts · 57 companies · 1 read**
+**171 posts · 57 companies · 1 read**
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -312,6 +312,7 @@ How teams roll agents out, govern them, and run an AI-native engineering org.
 - **Coinbase** — [Automating Figma-to-Code at Coinbase](https://www.coinbase.com/blog/automating-figma-to-code-at-coinbase)
 - **Spotify** — [Coding Is No Longer the Constraint: Scaling Developer Experience to Teams and Agents at Spotify](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 - **Cloudflare** — [How we’re rethinking work at Cloudflare with Cloudflare OS](https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/)
+- **OpenAI** — [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)
 
 ## 🥔 Poteto
 

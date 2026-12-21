@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**170 篇文章 · 57 家公司 · 已讀 1 篇**
+**171 篇文章 · 57 家公司 · 已讀 1 篇**
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -312,6 +312,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Coinbase** — [Automating Figma-to-Code at Coinbase](https://www.coinbase.com/blog/automating-figma-to-code-at-coinbase)
 - **Spotify** — [寫程式已不再是限制：Spotify 如何為團隊與 agents 擴展開發者體驗](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 - **Cloudflare** — [我們如何透過 Cloudflare OS 重新思考 Cloudflare 的工作方式](https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/)
+- **OpenAI** — [留在決策迴圈裡：衡量 agent 主導 AI 研究中的人類監督](https://openai.com/index/human-oversight-of-ai-research)
 
 ## 🥔 Poteto
 
