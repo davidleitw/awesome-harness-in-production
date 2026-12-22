@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**171 posts · 57 companies · 1 read**
+**175 posts · 57 companies · 1 read**
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -215,6 +215,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Meituan** — [Managing AI coding with agent-evaluation thinking: AI refactoring of 310k lines (Chinese)](https://tech.meituan.com/2026/05/07/Agent-AI-Coding.html)
 - **Meituan** — [Using AI coding in a system that cannot fail: distributed storage practice and limits (Chinese)](https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html)
 - **Meituan** — [AI coding and unit tests co-evolving: from verification to driving (Chinese)](https://tech.meituan.com/2025/12/05/AI-Coding-Unit-Testing.html)
+- **Replit** — [How we rebuilt our billing system and used agent swarms to check the math](https://frontier.replit.com/rebuilding-replit-billing)
 
 ### Evals and benchmarks
 
@@ -255,6 +256,7 @@ Coding agents that leave the laptop, run in the background for a long time, and 
 - **Anthropic** — [Building a C compiler with a team of parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler)
 - **SmartHR** — [AI-driven development: velocity 2x in a year, then 5x in a month (Japanese)](https://tech.smarthr.jp/entry/2026/12/02/170145)
 - **Slack** — [Speck: We moved the agent, not the work](https://slack.engineering/speck-we-moved-the-agent-not-the-work/)
+- **LINE Yahoo** — [Yahoo!ニュースの脆弱性対応をAIで自動化する (Japanese)](https://techblog.lycorp.co.jp/ja/20261221b)
 
 ## Scale, Operations & Cost
 
@@ -267,6 +269,7 @@ What happens once usage grows: cost, migrations, tech-debt cleanup, platform ope
 - **Salesforce** — [How Salesforce Operationalized AI Productivity at Scale](https://engineering.salesforce.com/how-salesforce-engineering-operationalized-ai-productivity-at-scale/)
 - **Harness** — [When Code Stops Being the Bottleneck: Scaling Source Control and CI for AI Agents](https://www.harness.io/blog/when-code-stops-being-the-bottleneck)
 - **Netflix** — [How Netflix Sees Inside GenAI Requests](https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a)
+- **Salesforce** — [AI Agent Platforms: Building Agents Is Easy. Running Them in Production Takes a Platform](https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/)
 
 ### Code migrations and tech debt
 
@@ -287,6 +290,7 @@ What happens once usage grows: cost, migrations, tech-debt cleanup, platform ope
 - **freee** — [freee's AI-driven development in numbers (part 2) (Japanese)](https://developers.freee.co.jp/entry/ai-driven-development-2025-report)
 - **Meta** — [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/)
 - **Shopify** — [90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust](https://shopify.engineering/rust)
+- **JetBrains** — [Bridging the Frontier With Efficiency: Self-Hosting Junie Lite](https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite/)
 
 ## Organizational Adoption & Governance
 

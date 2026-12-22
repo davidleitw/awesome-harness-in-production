@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**171 篇文章 · 57 家公司 · 已讀 1 篇**
+**175 篇文章 · 57 家公司 · 已讀 1 篇**
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -215,6 +215,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Meituan** — [用 Agent 評測的思維管理 AI Coding——31 萬行程式碼 AI 重構的實踐（簡體中文）](https://tech.meituan.com/2026/05/07/Agent-AI-Coding.html)
 - **Meituan** — [如何在「不能出錯」的系統裡使用 AI Coding？分散式儲存實踐與邊界（簡體中文）](https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html)
 - **Meituan** — [AI Coding 與單元測試的協同進化：從驗證到驅動（簡體中文）](https://tech.meituan.com/2025/12/05/AI-Coding-Unit-Testing.html)
+- **Replit** — [我們如何重建計費系統並用 agent swarm 驗證帳務數學](https://frontier.replit.com/rebuilding-replit-billing)
 
 ### 評測與 benchmark
 
@@ -255,6 +256,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Anthropic** — [用一組平行運作的 Claude 打造 C 編譯器](https://www.anthropic.com/engineering/building-c-compiler)
 - **SmartHR** — [靠 AI 驅動開發，velocity 花一年翻倍、接著一個月變成五倍：開發流程自動化，以及跨入需求定義階段（日文）](https://tech.smarthr.jp/entry/2026/12/02/170145)
 - **Slack** — [Speck：我們把 agent 搬到工作所在之處，而不是把工作搬走](https://slack.engineering/speck-we-moved-the-agent-not-the-work/)
+- **LINE Yahoo** — [用 AI 自動化 Yahoo! News 的漏洞修復流程（日文）](https://techblog.lycorp.co.jp/ja/20261221b)
 
 ## 規模化營運與成本
 
@@ -267,6 +269,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Salesforce** — [Salesforce 如何將大規模 AI 生產力導入日常運作](https://engineering.salesforce.com/how-salesforce-engineering-operationalized-ai-productivity-at-scale/)
 - **Harness** — [當寫程式不再是瓶頸：為 AI Agents 擴充原始碼版本控制與 CI](https://www.harness.io/blog/when-code-stops-being-the-bottleneck)
 - **Netflix** — [Netflix 如何看清 GenAI 請求的內部運作](https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a)
+- **Salesforce** — [AI Agent 平台：做出 agent 很容易，在正式環境穩定運作需要平台](https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/)
 
 ### 程式遷移與技術債
 
@@ -287,6 +290,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **freee** — [用數字回顧 freee 的 AI 驅動開發（後篇）（日文）](https://developers.freee.co.jp/entry/ai-driven-development-2025-report)
 - **Meta** — [從領域專業到 AI agents：Meta 如何大規模最佳化廣告推論叢集](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/)
 - **Shopify** — [距離黑色星期五 90 天：用 Rust 重寫 Shopify 的 Storefront Renderer](https://shopify.engineering/rust)
+- **JetBrains** — [以效率拉近前沿差距：自架 Junie Lite 的正式環境實戰](https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite/)
 
 ## 組織導入與治理
 
