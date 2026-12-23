@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**175 posts · 57 companies · 1 read**
+**179 posts · 57 companies · 1 read**
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -71,6 +71,7 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **Pinterest** — [Building an internal data science agent at Pinterest](https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4)
 - **ZOZO** — [AIエージェントによるモデル候補の探索 ── 任せたことと任せなかったこと (Japanese)](https://techblog.zozo.com/entry/ai-agent-model-exploration)
 - **Uber** — [From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber](https://www.uber.com/us/en/blog/ai-vibe-coding/)
+- **LINE Yahoo** — [脆弱性情報から影響調査・通知までをAIエージェントで自動化する (Japanese)](https://techblog.lycorp.co.jp/ja/20261222b)
 
 ### Inside product harnesses
 
@@ -134,6 +135,7 @@ Getting company knowledge, playbooks, and skills (AGENTS.md and the like) into t
 - **GitHub** — [Building an agentic memory system for GitHub Copilot](https://github.blog/ai-and-ml/github-copilot/building-an-agentic-memory-system-for-github-copilot/)
 - **LINE Yahoo** — [Making team memory searchable let us hand whole tasks to AI (Japanese)](https://techblog.lycorp.co.jp/ja/20260929a)
 - **Anthropic** — [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)
+- **GitHub** — [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
 
 ### Context engineering and workflows
 
@@ -145,6 +147,7 @@ Getting company knowledge, playbooks, and skills (AGENTS.md and the like) into t
 - **HumanLayer** — [Advanced Context Engineering for Coding Agents](https://www.humanlayer.dev/blog/advanced-context-engineering)
 - **Anthropic** — [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
 - **Figma** — [How we built a data ecosystem for AI agents](https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/)
+- **Google** — [How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
 
 ## Execution Environments & Sandboxes
 
@@ -240,6 +243,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Grab** — [Part 1: Grading an analytics agent like an exam](https://engineering.grab.com/part-1-grading-an-analytics-agent)
 - **Microsoft (VS Code)** — [VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one](https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper)
 - **Meta** — [Exploring AI-Assisted Privacy Vulnerability Discovery](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/)
+- **LINE Yahoo** — [インシデント調査にAIエージェントを導入するまで (Japanese)](https://techblog.lycorp.co.jp/ja/20261222a)
 
 ## Background & Async Coding Agents
 

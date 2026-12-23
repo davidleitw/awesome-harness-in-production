@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**175 篇文章 · 57 家公司 · 已讀 1 篇**
+**179 篇文章 · 57 家公司 · 已讀 1 篇**
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -71,6 +71,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Pinterest** — [在 Pinterest 打造內部資料科學 agent](https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4)
 - **ZOZO** — [用 AI agent 探索候選模型：哪些事交給它，哪些事沒交給它（日文）](https://techblog.zozo.com/entry/ai-agent-model-exploration)
 - **Uber** — [從提示詞到解決方案：Uber 30,000 個由 AI 打造的應用程式背後的平台](https://www.uber.com/us/en/blog/ai-vibe-coding/)
+- **LINE Yahoo** — [以 AI agent 自動化從漏洞資訊到影響調查與通知的流程（日文）](https://techblog.lycorp.co.jp/ja/20261222b)
 
 ### 產品 harness 的內部設計
 
@@ -134,6 +135,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **GitHub** — [為 GitHub Copilot 打造 agentic 記憶系統](https://github.blog/ai-and-ml/github-copilot/building-an-agentic-memory-system-for-github-copilot/)
 - **LINE Yahoo** — [把團隊的記憶變成可搜尋之後，就能把整個任務交給 AI 了（日文）](https://techblog.lycorp.co.jp/ja/20260929a)
 - **Anthropic** — [agent 記憶的組成](https://www.anthropic.com/research/components-of-agent-memory)
+- **GitHub** — [如果你的資料分析 agent 能在請求之間持續學習會如何？Qubot 的兩個學習迴圈](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
 
 ### Context engineering 與工作流程
 
@@ -145,6 +147,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **HumanLayer** — [給 coding agents 的進階 context 工程](https://www.humanlayer.dev/blog/advanced-context-engineering)
 - **Anthropic** — [AI agents 的有效 context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
 - **Figma** — [我們如何為 AI agents 打造資料生態系](https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/)
+- **Google** — [Google 如何以 ADK 與 MCP 打造資料中心供應鏈 AI 平台](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
 
 ## 執行環境與沙箱
 
@@ -240,6 +243,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Grab** — [第 1 部分：像考試一樣為分析型 agent 評分](https://engineering.grab.com/part-1-grading-an-analytics-agent)
 - **Microsoft (VS Code)** — [VS Code Sweeper：審查 25,000 個 issue，以及我們何時讓 bot 關閉一個 issue](https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper)
 - **Meta** — [探索運用 AI 輔助發掘隱私漏洞](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/)
+- **LINE Yahoo** — [將 AI agent 導入事件調查的實戰紀錄（日文）](https://techblog.lycorp.co.jp/ja/20261222a)
 
 ## 背景／非同步 coding agent
 
