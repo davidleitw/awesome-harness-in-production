@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**179 posts · 57 companies · 1 read**
+**182 posts · 57 companies · 1 read**
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -190,6 +190,7 @@ Remote dev environments, sandboxes, MCP gateways, identity and isolation: the la
 - **Mercari** — [Enabling AI usage at Mercari with Secure Devin Management](https://engineering.mercari.com/en/blog/entry/20260403-secure-devin-management/)
 - **LINE Yahoo** — [LINEヤフー AI Guardrailsで実践する外部ガードレール完全ガイド (Japanese)](https://techblog.lycorp.co.jp/ja/20261216a)
 - **Uber** — [Securing AI Agents: Lessons From Real-World Deployment](https://www.uber.com/us/en/blog/securing-ai-agents/)
+- **LangChain** — [How current models misbehave](https://www.langchain.com/blog/how-current-models-misbehave)
 
 ## Verification, Evals & CI
 
@@ -219,6 +220,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Meituan** — [Using AI coding in a system that cannot fail: distributed storage practice and limits (Chinese)](https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html)
 - **Meituan** — [AI coding and unit tests co-evolving: from verification to driving (Chinese)](https://tech.meituan.com/2025/12/05/AI-Coding-Unit-Testing.html)
 - **Replit** — [How we rebuilt our billing system and used agent swarms to check the math](https://frontier.replit.com/rebuilding-replit-billing)
+- **LINE Yahoo** — [AIエージェントに任せる「いつもの確認」をチームで再現できるようにする (Japanese)](https://techblog.lycorp.co.jp/ja/20261223c)
 
 ### Evals and benchmarks
 
@@ -244,6 +246,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Microsoft (VS Code)** — [VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one](https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper)
 - **Meta** — [Exploring AI-Assisted Privacy Vulnerability Discovery](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/)
 - **LINE Yahoo** — [インシデント調査にAIエージェントを導入するまで (Japanese)](https://techblog.lycorp.co.jp/ja/20261222a)
+- **Replit** — [Self-Driving Security at Replit, Part 1](https://frontier.replit.com/self-driving-security-at-replit-part-1)
 
 ## Background & Async Coding Agents
 

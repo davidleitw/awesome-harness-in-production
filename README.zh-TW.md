@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**179 篇文章 · 57 家公司 · 已讀 1 篇**
+**182 篇文章 · 57 家公司 · 已讀 1 篇**
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -190,6 +190,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **Mercari** — [以安全的 Devin 管理機制推動 Mercari 的 AI 運用](https://engineering.mercari.com/en/blog/entry/20260403-secure-devin-management/)
 - **LINE Yahoo** — [運用 LINE Yahoo AI Guardrails 實作外部護欄的完整指南（日文）](https://techblog.lycorp.co.jp/ja/20261216a)
 - **Uber** — [如何保護 AI agents：從實際部署中學到的經驗](https://www.uber.com/us/en/blog/securing-ai-agents/)
+- **LangChain** — [現行模型如何越界與不當行為：13 款模型的 agent 安全實測報告](https://www.langchain.com/blog/how-current-models-misbehave)
 
 ## 驗證、評測與 CI
 
@@ -219,6 +220,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Meituan** — [如何在「不能出錯」的系統裡使用 AI Coding？分散式儲存實踐與邊界（簡體中文）](https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html)
 - **Meituan** — [AI Coding 與單元測試的協同進化：從驗證到驅動（簡體中文）](https://tech.meituan.com/2025/12/05/AI-Coding-Unit-Testing.html)
 - **Replit** — [我們如何重建計費系統並用 agent swarm 驗證帳務數學](https://frontier.replit.com/rebuilding-replit-billing)
+- **LINE Yahoo** — [讓團隊也能重現交給 AI agent 的「例行檢查」（日文）](https://techblog.lycorp.co.jp/ja/20261223c)
 
 ### 評測與 benchmark
 
@@ -244,6 +246,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Microsoft (VS Code)** — [VS Code Sweeper：審查 25,000 個 issue，以及我們何時讓 bot 關閉一個 issue](https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper)
 - **Meta** — [探索運用 AI 輔助發掘隱私漏洞](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/)
 - **LINE Yahoo** — [將 AI agent 導入事件調查的實戰紀錄（日文）](https://techblog.lycorp.co.jp/ja/20261222a)
+- **Replit** — [Replit 的自動駕駛資安（上）：以即時核心事件與自主資安 agent 守護基礎設施](https://frontier.replit.com/self-driving-security-at-replit-part-1)
 
 ## 背景／非同步 coding agent
 
