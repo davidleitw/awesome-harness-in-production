@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**182 posts · 57 companies · 1 read**
+**183 posts · 57 companies · 1 read**
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -247,6 +247,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - **Meta** — [Exploring AI-Assisted Privacy Vulnerability Discovery](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/)
 - **LINE Yahoo** — [インシデント調査にAIエージェントを導入するまで (Japanese)](https://techblog.lycorp.co.jp/ja/20261222a)
 - **Replit** — [Self-Driving Security at Replit, Part 1](https://frontier.replit.com/self-driving-security-at-replit-part-1)
+- **Salesforce** — [AI-Powered SRE: How Salesforce Commerce Engineering Sustained 99.999% Availability Under Peak Traffic and Bot Attacks](https://engineering.salesforce.com/ai-powered-sre-how-salesforce-commerce-engineering-sustained-99-999-availability-under-peak-traffic-and-bot-attacks/)
 
 ## Background & Async Coding Agents
 

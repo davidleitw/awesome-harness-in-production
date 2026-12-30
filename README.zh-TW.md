@@ -6,7 +6,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-**182 篇文章 · 57 家公司 · 已讀 1 篇**
+**183 篇文章 · 57 家公司 · 已讀 1 篇**
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -247,6 +247,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - **Meta** — [探索運用 AI 輔助發掘隱私漏洞](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/)
 - **LINE Yahoo** — [將 AI agent 導入事件調查的實戰紀錄（日文）](https://techblog.lycorp.co.jp/ja/20261222a)
 - **Replit** — [Replit 的自動駕駛資安（上）：以即時核心事件與自主資安 agent 守護基礎設施](https://frontier.replit.com/self-driving-security-at-replit-part-1)
+- **Salesforce** — [AI 驅動的 SRE：Salesforce Commerce 工程團隊如何在流量高峰與 bot 攻擊下維持 99.999% 可用性](https://engineering.salesforce.com/ai-powered-sre-how-salesforce-commerce-engineering-sustained-99-999-availability-under-peak-traffic-and-bot-attacks/)
 
 ## 背景／非同步 coding agent
 
