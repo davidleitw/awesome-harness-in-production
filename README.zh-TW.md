@@ -72,6 +72,7 @@ Harness 指的是模型以外的整套系統：agent 在什麼環境裡執行、
 - **ZOZO** — [用 AI agent 探索候選模型：哪些事交給它，哪些事沒交給它（日文）](https://techblog.zozo.com/entry/ai-agent-model-exploration)
 - **Uber** — [從提示詞到解決方案：Uber 30,000 個由 AI 打造的應用程式背後的平台](https://www.uber.com/us/en/blog/ai-vibe-coding/)
 - **LINE Yahoo** — [以 AI agent 自動化從漏洞資訊到影響調查與通知的流程（日文）](https://techblog.lycorp.co.jp/ja/20261222b)
+- **Salesforce** — [Claude 不只產生程式碼：打造可大規模運作的自主工程架構](https://engineering.salesforce.com/claude-beyond-code-generation-architecting-autonomous-engineering-at-scale/)
 
 ### 產品 harness 的內部設計
 
