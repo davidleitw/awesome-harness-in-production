@@ -4,7 +4,7 @@
 
 整理各家公司在正式環境怎麼打造 AI agent 的 harness。清單會持續追蹤各家的工程部落格，有新文章就補進來。
 
-184 篇文章 · 57 家公司 · 已讀 1 篇
+185 篇文章 · 57 家公司 · 已讀 1 篇
 
 文章數的計算方式：統計「從這裡開始」以外的條目，每個條目算一篇；同一條目附帶的第二個連結（續篇、演講等）不另外計數。「從這裡開始」只是重複列出下方的精選條目。文末附錄的官方文件不計入。
 
@@ -204,6 +204,7 @@ eval、測試、AI code review、回饋迴路，以及用機制把品質變成�
 - [更多 agents、更少盲點：深入 GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) - GitHub。Copilot code review 透過投票或代理程式彙整互補模型的獨立發現，以減少誤報。
 - [審查意見由 AI 撰寫，由人挑選（日文）](https://blog.recruit.co.jp/data/articles/ai-review-skills/) - Recruit。Claude Code 技能將審查留言草稿分成四類，只發布審查者核准的留言。
 - [混用不同的 AI 供應商能改善程式碼審查嗎？](https://blog.jetbrains.com/research/2026/12/multi-code-review/) - JetBrains。以最強兩個模型模擬完美篩選審查建議，IntelliJ Ultimate 的任務救回率跨供應商為 11%，同供應商為 6%。
+- [AI 時代的大規模系統汰換 ── 開發加快後浮現的審查與驗證瓶頸（日文）](https://techblog.zozo.com/entry/ai-era-large-scale-replacement) - ZOZO。結帳流程汰換團隊如何因應 AI 加快實作後的程式碼審查、測試確認與問題追查瓶頸。
 
 ### 測試與回饋迴圈
 

@@ -4,7 +4,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-184 posts · 57 companies · 1 read
+185 posts · 57 companies · 1 read
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -204,6 +204,7 @@ Evals, tests, AI code review, and feedback loops that turn quality into checks y
 - [More agents, fewer blind spots: Inside GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) - GitHub. Copilot code review combines independent findings from complementary models through voting or agent synthesis to reduce false positives.
 - [AI drafts the review, humans choose (Japanese)](https://blog.recruit.co.jp/data/articles/ai-review-skills/) - Recruit. A Claude Code skill classifies draft review comments into four categories and posts only those approved by reviewers.
 - [Does Mixing AI Providers Improve Code Review?](https://blog.jetbrains.com/research/2026/12/multi-code-review/) - JetBrains. With perfect filtering simulated, cross-provider review rescued 11% versus 6% for same-provider review on IntelliJ Ultimate using the top pair.
+- [AI時代の大規模リプレイス ── 開発が速くなった先で見えたレビューと検証のボトルネック (Japanese)](https://techblog.zozo.com/entry/ai-era-large-scale-replacement) - ZOZO. How a checkout migration team addressed code review, test verification, and troubleshooting bottlenecks after AI sped up implementation.
 
 ### Testing and feedback loops
 
