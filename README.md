@@ -6,7 +6,7 @@
 
 How companies build AI agent harnesses in production. We keep tracking company engineering blogs and add new posts as they come out.
 
-**182 posts · 57 companies · 1 read**
+**183 posts · 57 companies · 1 read**
 
 How posts are counted: each entry outside "Start here" counts as one post. Extra links on the same entry (a Part 2, a talk, and so on) are not counted separately. "Start here" only repeats selected entries listed further down. The official docs in the appendix at the end are not counted.
 
@@ -72,6 +72,7 @@ How agent harnesses are structured: task decomposition, multi-agent coordination
 - **ZOZO** — [AIエージェントによるモデル候補の探索 ── 任せたことと任せなかったこと (Japanese)](https://techblog.zozo.com/entry/ai-agent-model-exploration)
 - **Uber** — [From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber](https://www.uber.com/us/en/blog/ai-vibe-coding/)
 - **LINE Yahoo** — [脆弱性情報から影響調査・通知までをAIエージェントで自動化する (Japanese)](https://techblog.lycorp.co.jp/ja/20261222b)
+- **Salesforce** — [Claude Beyond Code Generation: Architecting Autonomous Engineering at Scale](https://engineering.salesforce.com/claude-beyond-code-generation-architecting-autonomous-engineering-at-scale/)
 
 ### Inside product harnesses
 
